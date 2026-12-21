@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>各种烟花品牌 | 新春品牌精选</title>
+    <meta name="description" content="新春限定多品牌商品展示平台">
+    <link rel="stylesheet" href="style.css">
+    <script src="product.js" defer></script>
+    <script src="language.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- 顶部新年祝福 -->
+<div class="top-banner">
+    🧧 好运相伴 · GOOD FORTUNE & BRILLIANT MOMENTS · 璀璨时刻 🧧
+</div>
+
+<!-- 导航栏 -->
+<header class="header">
+    <a href="#home" class="logo">
+        <span class="logo-icon">福</span>
+        <span>H&C<br><small>FIREWORK</small></span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav id="navMenu">
+        <a href="#home" data-i18n="home">首页</a>
+
+<a href="#brands" data-i18n="brands">品牌</a>
+
+<a href="#featured" data-i18n="featured">精选商品</a>
+
+<a href="#about" data-i18n="about">关于我们</a>
+
+<a href="#contact" data-i18n="contact">联系我们</a>
+
+        <!-- 网页语言切换 -->
+<div class="language-switcher">
+    <label for="languageSelect" data-i18n="language">语言</label>
+
+    <select id="languageSelect">
+        <option value="zh">中文</option>
+        <option value="en">English</option>
+    </select>
+</div>
+    </nav>
+
+    <a href="#brands" class="header-button">
+        探索品牌 ↗</a>
+</header>
+
+<main>
+
+<!-- 新年主视觉 -->
+<section class="hero" id="home">
+
+    <div class="lantern lantern-left">🏮</div>
+    <div class="lantern lantern-right">🏮</div>
+
+    <div class="firework firework-one">✦</div>
+    <div class="firework firework-two">✳</div>
+    <div class="firework firework-three">✧</div>
+
+    <div class="hero-content">
+        <div class="new-year-label">
+            ✨ SPECIAL NEW YEAR EDITION 2027 ✨
+        </div>
+
+        <h1 data-i18n="welcome">
+            烟花迎新春<br>
+            <span>好运旺全年！</span>
+        </h1>
+
+        <p data-i18n="welcomeText">
+            迎接全新的一年，发现更多款式的烟花。
+            精选不同品牌商品，让每天都有不一样的烟花色彩。
+        </p>
+
+        <a href="#brands" class="hero-button">
+            <span data-i18n="welcomeButton">
+                开启新春探索
+            </span>
+            <span>→</span>
+        </a>
+
+        <div class="hero-greeting">
+            🧧 新年快乐 · 万事如意 · 好运连连 🧧
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="hero-circle"></div>
+
+        <div class="hero-photo hero-photo-one">
+            <img src="https://i.postimg.cc/J0fQ9b1y/photo-2026-12-19-21-17-41.jpg"
+                 alt="财神烟花">
+        </div>
+
+        <div class="hero-photo hero-photo-two">
+            <img src="https://i.postimg.cc/yxMTwFV3/photo-2026-12-19-21-17-47.jpg"
+                 alt="VIP烟花">
+        </div>
+
+        <div class="gold-sticker">
+            <span>NEW</span>
+            YEAR
+            <b>2027</b>
+        </div>
+
+        <div class="hero-decoration">福</div>
+    </div>
+
+    <div class="hero-bottom">WELCOME TO THE WORLD OF FIREWORKS ↓</div>
+</section>
+
+<!-- 新年特色 -->
+<section class="benefits">
+    <div>
+        <span>🧧</span>
+        <strong>新春精选</strong>
+        <small>精选不同品牌商品</small>
+    </div>
+
+    <div>
+        <span>✨</span>
+        <strong>威力更足</strong>
+        <small>发现你的个人风格</small>
+    </div>
+
+    <div>
+        <span>🎁</span>
+        <strong>多元品牌</strong>
+        <small>不同品牌自由浏览</small>
+    </div>
+
+    <div>
+        <span>🏮</span>
+        <strong>商品参考</strong>
+        <small>图片及视频展示</small>
+    </div>
+</section>
+
+<!-- 品牌展示 -->
+<section class="brand-section section" id="brands">
+
+    <div class="section-title">
+        <div class="title-tag">OUR FIREWORKS COLLECTION</div>
+        <h2 data-i18n="Product">新春品牌 <span>精选</span></h2>
+        <p>探索烟花系列，发现属于你的精彩。</p>
+    </div>
+
+    <div class="brand-navigation" id="brandNavigation"></div>
+
+    <div class="category-area">
+        <div>
+            <span class="category-heading">商品分类 CATEGORY</span>
+            <div class="category-navigation" id="categoryNavigation"></div>
+        </div>
+
+        <span class="product-count" id="productCount"></span>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <div class="empty-message" id="emptyMessage" hidden>
+        <div>🏮</div>
+        <h3>这个分类暂时没有商品</h3>
+        <p>敬请期待更多精选商品。</p>
+    </div>
+
+</section>
+
+
+<!-- 首页随机商品 -->
+<section class="featured-section" id="featured">
+
+    <div class="featured-text">
+        <div class="title-tag">NEW YEAR INSPIRATION</div>
+        
+        <h2 data-i18n="randomProducts">
+            烟花耀新年<br><span>财运滚滚来！</span>
+        </h2>
+
+        <p>
+            每一次刷新，都有不一样的商品排列。
+            让不同品牌的精选商品带给你新的搭配灵感。
+        </p>
+        <a href="#brands" class="featured-button">
+            查看全部商品 →
+        </a>
+    </div>
+
+    <div class="random-grid" id="randomGrid"></div>
+
+    <div class="featured-decoration">2027</div>
+
+</section>
+
+<!-- 关于我们 -->
+<section class="about-section section" id="about">
+
+    <div class="about-image">
+        <div class="about-image-circle"></div>
+
+        <div class="about-big-character">春</div>
+
+        <div class="about-image-text">
+            HAPPY NEW YEAR<br>
+            HAPPY NEW STYLE
+        </div>
+    </div>
+
+    <div class="about-content">
+
+        <div class="title-tag">ABOUT OUR WEBSITE</div>
+
+        <h2 data-i18n="aboutTitle">
+            关于我们<br>
+            <span>让每一次绽放都充满祝福。</span>
+        </h2>
+
+        <p data-i18n="aboutText">
+            🎆 财神烟花 × VIP FIREWORKS
+            双品牌联手 · 六年专业经验 · 绽放璀璨精彩
+            📦 我们是一支拥有6年烟花销售经验的专业团队，旗下结合「财神烟花」与「VIP FIREWORKS」两大品牌，专注于烟花批发、销售、门市零售及专业焰火设计与燃放服务，致力于为广大客户提供多元化的烟花产品与优质服务。
+            ✨ 凭借多年的行业经验与团队专业知识，我们不断精选优质烟花产品，提供丰富的产品种类、多样化的视觉效果及不同档次的选择，无论是节日庆典、喜庆活动还是大型烟花盛会，都能满足不同客户的需求。
+        </p>
+
+        <p>
+            🎇 财神送福，VIP 绽放！
+            六年专业经验，陪伴每一份精彩！
+        </p>
+
+        <div class="about-points">
+            <div>✦ 多品牌商品展示</div>
+            <div>✦ 简单清晰的分类</div>
+            <div>✦ 商品图片与视频参考</div>
+            <div>✦ 方便浏览的响应式设计</div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- 联系我们 -->
+<section class="contact-section" id="contact">
+
+    <div class="contact-container">
+
+        <div class="title-tag">GET IN TOUCH</div>
+
+        <h2 data-i18n="contactTitle">新的一年，<span>欢迎联系！</span></h2>
+
+        <p>
+            如果你想了解更多品牌及商品资料，
+            欢迎通过以下方式联系我们。
+        </p>
+
+        <div class="contact-grid" id="contactGrid"></div>
+
+        <div class="contact-wish">
+            🧧 祝大家新年快乐 · 万事如意 🧧
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- 页脚 -->
+<footer class="footer">
+
+    <div class="footer-logo">福 · H&C FIREWORK</div>
+
+    <p>发现新款 · 分享灵感 · 展示品牌</p>
+
+    <div class="footer-links">
+        <a href="#home">首页</a>
+        <a href="#brands">品牌</a>
+        <a href="#about">关于我们</a>
+        <a href="#contact">联系我们</a>
+    </div>
+
+    <small>
+        © <span id="year"></span> The Star Of Luck, Shining With Brilliance.
+    </small>
+
+</footer>
+
+<!-- 商品详情弹窗 -->
+<div class="modal" id="productModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="modalClose">×</button>
+
+        <div class="modal-image">
+            <img id="modalImage" src="" alt="商品图片">
+        </div>
+
+        <div class="modal-information">
+
+            <div class="modal-brand" id="modalBrand"></div>
+
+            <h2 id="modalName"></h2>
+
+            <div class="modal-category" id="modalCategory"></div>
+
+            <div class="modal-price" id="modalPrice"></div>
+
+            <p id="modalDescription"></p>
+
+            <div id="videoSection" hidden>
+                <h3>🎬 商品参考视频</h3>
+                <video id="modalVideo" controls playsinline></video>
+            </div>
+
+            <div class="modal-note">
+                温馨提示：本网站仅供商品展示及参考。
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+    // 防止页面加载后出现空白的当前年份
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
