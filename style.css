@@ -1375,3 +1375,56 @@ img {
         transition-duration: .01ms !important;
     }
 }
+
+/* =================================
+   手机版导航菜单
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+        cursor: pointer;
+        font-size: 30px;
+        color: #30201c;
+        z-index: 100;
+    }
+
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        background: #fffaf1;
+
+        flex-direction: column;
+        gap: 0;
+
+        padding: 15px 7%;
+
+        box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+
+        z-index: 99;
+    }
+
+    .header nav.active {
+        display: flex;
+    }
+
+    .header nav a {
+        padding: 15px 0;
+        border-bottom: 1px solid #eee0ca;
+        font-size: 15px;
+    }
+
+    .language-switcher {
+        padding: 15px 0;
+    }
+
+    .header-button {
+        display: none;
+    }
+
+}
