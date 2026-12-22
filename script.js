@@ -12,6 +12,35 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
+   // 手机版导航菜单
+const menuBtn = document.getElementById("menuBtn");
+const navMenu = document.getElementById("navMenu");
+
+if (menuBtn && navMenu) {
+
+    menuBtn.addEventListener("click", function () {
+
+        navMenu.classList.toggle("active");
+
+        menuBtn.textContent =
+            navMenu.classList.contains("active") ? "✕" : "☰";
+
+    });
+
+    // 点击导航链接后自动关闭菜单
+    navMenu.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            navMenu.classList.remove("active");
+            menuBtn.textContent = "☰";
+
+        });
+
+    });
+
+}
+
     // 读取商品资料
     var productData = [];
 
