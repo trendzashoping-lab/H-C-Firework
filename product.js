@@ -522,6 +522,123 @@ const PRODUCTS = [
         description: "",
         video: ""
     },
+
+   {
+        id: 42,
+        brand: "财神",
+        name: "9寸高 1.2寸 100发 硬货 1/1",
+        name_en: "9 Inch Height 1.2 Inch Hole 100 Shots Premium Quality 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/KjTQQ0Jq/mmexport1797433115056.jpg",
+        price: "RM 800.00",
+        description: "钛雷效果 + 全扇形",
+        description_en: "Titanium Thunder Effect + Full Fan Shaped Effect",
+        video: ""
+    },
+
+   {
+        id: 43,
+        brand: "财神",
+        name: "9寸高 1.2寸 119发 梦幻水晶 1/1",
+        name_en: "9 Inch Height 1.2 Inch Hole 119 Shots Dream Crystal 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/tRnrXgp0/mmexport1797433118592.jpg",
+        price: "RM 980.00",
+        description: "全扇形",
+        description_en: "Full Fan Shaped Effect",
+        video: ""
+    },
+
+   {
+        id: 44,
+        brand: "财神",
+        name: "9寸高 1.2寸 100发 一路长虹 2/1",
+        name_en: "9 Inch Height 1.2 Inch Hole 100 Shots Rainbow Streches Across The Sky 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/FFkP9KN4/mmexport1797433120828.jpg",
+        price: "RM 600.00",
+        description: "全扇形",
+        description_en: "Full Fan Shaped Effect",
+        video: ""
+    },
+
+   {
+        id: 45,
+        brand: "财神",
+        name: "9寸高 1.2寸 100发 粉焰 1/1",
+        name_en: "9 Inch Height 1.2 Inch Hole 100 Shots Pink Flame 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/BZPhqv4J/mmexport1797433122857.jpg",
+        price: "RM 850.00",
+        description: "全扇形",
+        description_en: "Full Fan Shaped Effect",
+        video: ""
+    },
+
+   {
+        id: 46,
+        brand: "财神",
+        name: "9寸高 1.2寸 98发 迎蓝而上 2/1",
+        name_en: "9 Inch Height 1.2 Inch Hole 98 Shots Rise With The Blue Sky 2/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/ZYvfTq4W/mmexport1797433127171.jpg",
+        price: "RM 600.00",
+        description: "直型 + 3层效果",
+        description_en: "Straight Effect + 3 Layers Effect",
+        video: ""
+    },
+
+   {
+        id: 47,
+        brand: "财神",
+        name: "9寸高 1.2寸 100发 醉美星空 1/1",
+        name_en: "9 Inch Height 1.2 Inch Hole 100 Shots Beautyful Starry Sky 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/qB6mk742/mmexport1797433134937.jpg",
+        price: "RM 850.00",
+        description: "直型 + 扇形效果",
+        description_en: "Straight Effect + Fan Shaped Effect",
+        video: ""
+    },
+
+   {
+        id: 48,
+        brand: "财神",
+        name: "8寸高 1寸 112发 奇光异光 / 焰遇精彩 2/1",
+        name_en: "8 Inch Height 1 Inch Hole 112 Shots  2/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/VLX6jXBW/mmexport1797433137431.jpg",
+        price: "RM 550.00",
+        description: "扇形效果",
+        description_en: "Fan Shaped Effect",
+        video: ""
+    },
+
+   {
+        id: 49,
+        brand: "财神",
+        name: "8寸高 1寸 112发 奇光异光 / 焰遇精彩 2/1",
+        name_en: "8 Inch Height 1 Inch Hole 112 Shots Spectacular And Magical Light 2/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/VLX6jXBW/mmexport1797433137431.jpg",
+        price: "RM 550.00",
+        description: "扇形效果",
+        description_en: "Fan Shaped Effect",
+        video: ""
+    },
+
+   {
+        id: 50,
+        brand: "财神",
+        name: "9寸高 1寸+1.2寸 132发 九天魔音 2/1",
+        name_en: "9 Inch Height 1 + 1.2 Inch Hole 112 Shots Divine Sound Of Nine Heavens 2/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/SNcsWc76/mmexport1797433139597.jpg",
+        price: "RM 650.00",
+        description: "歌王 + 轰炸效果",
+        description_en: "King Of Singer + Explosive Effect",
+        video: ""
+    }
 ];
 
 
