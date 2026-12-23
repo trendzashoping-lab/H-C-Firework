@@ -544,9 +544,8 @@ closeButton.type = "button";
 
 
     /* ==========================================
-    /* ==========================================
-   购物清单 + WhatsApp 系统
-========================================== */
+       购物清单 + WhatsApp 系统
+       ========================================== */
 
 // WhatsApp 联系号码
 const WHATSAPP_NUMBER = "601123453713";
@@ -597,7 +596,7 @@ function saveShoppingCart() {
 const cartRoot = document.createElement("div");
 cartRoot.id = "hcCartRoot";
 
-cartRoot.innerHTML = 
+cartRoot.innerHTML = `
     <button id="cartFloatBtn" type="button">
         🛒 <span id="cartBadge">0</span>
         <span id="cartFloatText">我的清单</span>
@@ -621,7 +620,7 @@ cartRoot.innerHTML =
             </button>
         </div>
     </div>
-;
+`;
 
 document.body.appendChild(cartRoot);
 
@@ -737,13 +736,13 @@ function renderShoppingCart() {
     itemsArea.innerHTML = "";
 
     if (validItems.length === 0) {
-        itemsArea.innerHTML = 
-            <div class="cart-empty">
-                ${isEnglish
-                    ? "Your list is currently empty."
-                    : "你的清单目前还是空的，快去挑选喜欢的商品吧！"}
-            </div>
-        ;
+       itemsArea.innerHTML = `
+           <div class="cart-empty">
+               ${isEnglish
+               ? "Your list is currently empty."
+               : "你的清单目前还是空的，快去挑选喜欢的商品吧！"}
+           </div>
+       `;
     }
 
     validItems.forEach(function (item) {
@@ -776,15 +775,15 @@ function renderShoppingCart() {
         const controls = document.createElement("div");
         controls.className = "cart-controls";
 
-        controls.innerHTML = 
+        controls.innerHTML = `
             <button type="button" data-action="minus">−</button>
             <span>${item.quantity}</span>
             <button type="button" data-action="plus">+</button>
             <button type="button" data-action="remove">
                 ${isEnglish ? "Delete" : "删除"}
             </button>
-        ;
-
+        `;
+       
         controls.querySelector('[data-action="minus"]')
             .addEventListener("click", function () {
                 changeCartQuantity(item.id, -1);
@@ -880,9 +879,10 @@ document.getElementById("cartWhatsAppBtn").addEventListener(
 // 初始化购物清单
 renderShoppingCart();
     
+          /* ==========================================
        7. 显示商品卡片
        ========================================== */
-
+   
     function renderProducts() {
 
         if (!productGrid) {
@@ -975,6 +975,20 @@ renderShoppingCart();
 
                 button.type = "button";
 
+               // 加入购物清单按钮
+              var addCartButton = createElement(
+                  "button",
+                  "add-cart-btn",
+              getCartLanguage() === "en" ? "Add to List" : "加入清单"
+              );
+
+              addCartButton.type = "button";
+
+              addCartButton.addEventListener("click", function (event) {
+                  event.stopPropagation();
+                  addToShoppingCart(product);
+              });
+
                 button.addEventListener("click", function () {
                     openProductModal(product);
                 });
@@ -992,6 +1006,7 @@ renderShoppingCart();
                 info.appendChild(category);
                 info.appendChild(price);
                 info.appendChild(button);
+                info.appendChild(addCartButton);
 
                 card.appendChild(image);
                 card.appendChild(info);
