@@ -228,7 +228,7 @@ const PRODUCTS = [
         name: "金牛 【炸珠响天雷】 20/20/3",
         name_en: "Golden Bull 【Thunderous Sky Shaking Explosion】 20/20/3",
         category: "其他",
-        image: "https://i.postimg.cc/fR0jmXgV/mmexport1797433104253.jpg",
+        image: "https://i.postimg.cc/GhCxv2Ld/mmexport1797433106584.jpg",
         price: "RM 0.00",
         description: "炸珠响天雷",
         description_en: "Thunderous Sky Shaking Explosion",
