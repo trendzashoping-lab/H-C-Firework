@@ -1428,3 +1428,449 @@ img {
     }
 
 }
+
+/* ==========================================
+   H&C FIREWORK - PREMIUM SHOPPING CART
+   红金高级购物车与商品按钮
+========================================== */
+
+/* 品牌按钮美化 */
+
+.brand-button {
+    background: linear-gradient(145deg, #fffdf8, #fff3df);
+    border: 1px solid #dfc18a;
+    color: #79502c;
+    padding: 13px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: .5px;
+    transition: all .3s ease;
+    box-shadow: 0 3px 10px rgba(120, 70, 20, .06);
+}
+
+.brand-button:hover {
+    background: linear-gradient(135deg, #fff0c5, #e8bd62);
+    border-color: #c18a32;
+    color: #79101b;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(150, 90, 20, .15);
+}
+
+.brand-button.active {
+    background: linear-gradient(135deg, #c91c32, #790b18);
+    color: #ffe6a0;
+    border-color: #e8b94f;
+    box-shadow: 0 6px 18px rgba(181, 18, 36, .25);
+}
+
+
+/* 商品详情与加入清单按钮 */
+
+.product-info .view-product-btn,
+.product-info .add-cart-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: calc(50% - 5px);
+    min-height: 42px;
+    margin-top: 14px;
+    padding: 9px 5px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.product-info .view-product-btn {
+    background: linear-gradient(135deg, #a90e23, #710817);
+    color: #fff5dc;
+    border: 1px solid #a90e23;
+}
+
+.product-info .view-product-btn:hover {
+    background: linear-gradient(135deg, #d21e35, #920d20);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(181, 18, 36, .2);
+}
+
+.product-info .add-cart-btn {
+    background: linear-gradient(135deg, #ffe9a5, #dca83c);
+    color: #74101b;
+    border: 1px solid #d6a33d;
+}
+
+.product-info .add-cart-btn:hover {
+    background: linear-gradient(135deg, #fff2c5, #efc45f);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(180, 130, 40, .2);
+}
+
+
+/* 购物车悬浮按钮 */
+
+#cartFloatBtn {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 9998;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 58px;
+    padding: 0 22px;
+
+    background: linear-gradient(135deg, #c91c32, #720817);
+    color: #ffe6a0;
+
+    border: 2px solid #e8b94f;
+    border-radius: 50px;
+
+    font-size: 15px;
+    font-weight: 900;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 25px rgba(90, 0, 10, .28),
+        inset 0 1px 2px rgba(255,255,255,.2);
+
+    transition: all .3s ease;
+}
+
+#cartFloatBtn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(90, 0, 10, .35);
+}
+
+
+/* 购物车数量徽标 */
+
+#cartBadge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 23px;
+    height: 23px;
+    padding: 0 6px;
+
+    background: #ffe6a0;
+    color: #850d1d;
+
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 900;
+}
+
+
+/* 购物车面板 */
+
+#cartPanel {
+    position: fixed;
+    right: 25px;
+    bottom: 98px;
+
+    width: min(420px, calc(100vw - 30px));
+    max-height: min(650px, calc(100vh - 125px));
+
+    display: flex;
+    flex-direction: column;
+
+    background: #fffaf1;
+    border: 1px solid #e8c77f;
+    border-radius: 18px;
+
+    z-index: 9999;
+
+    overflow: hidden;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(20px) scale(.97);
+
+    box-shadow: 0 18px 55px rgba(55, 5, 10, .25);
+
+    transition: all .3s ease;
+}
+
+#cartPanel.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+}
+
+
+/* 购物车标题 */
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px;
+
+    background: linear-gradient(135deg, #a90e23, #650713);
+    color: #ffe6a0;
+
+    border-bottom: 2px solid #e8b94f;
+}
+
+.cart-header h2 {
+    font-size: 18px;
+    font-weight: 900;
+}
+
+#cartCloseBtn {
+    width: 34px;
+    height: 34px;
+
+    border: 1px solid #e8b94f;
+    border-radius: 50%;
+
+    background: transparent;
+    color: #ffe6a0;
+
+    font-size: 23px;
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+#cartCloseBtn:hover {
+    background: #ffe6a0;
+    color: #790b18;
+    transform: rotate(90deg);
+}
+
+
+/* 购物车商品区域 */
+
+#cartItems {
+    padding: 15px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #eadbc4;
+}
+
+.cart-item-details {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.cart-item-details strong {
+    color: #5b1820;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.cart-item-details small {
+    color: #927b66;
+    font-size: 11px;
+}
+
+
+/* 商品数量控制 */
+
+.cart-controls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.cart-controls button {
+    min-width: 30px;
+    height: 30px;
+
+    border: 1px solid #dfc18a;
+    border-radius: 7px;
+
+    background: #fff0d2;
+    color: #81101d;
+
+    font-weight: 900;
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+.cart-controls button:hover {
+    background: #b51224;
+    color: white;
+    border-color: #b51224;
+}
+
+.cart-controls span {
+    min-width: 22px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 900;
+    color: #5b1820;
+}
+
+.cart-controls button[data-action="remove"] {
+    padding: 0 9px;
+    background: #fff0ed;
+    color: #b51224;
+    border-color: #e8b9b0;
+    font-size: 10px;
+}
+
+
+/* 空购物车提示 */
+
+.cart-empty {
+    padding: 45px 15px;
+    text-align: center;
+    color: #987e68;
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* 购物车底部 */
+
+.cart-footer {
+    padding: 17px;
+
+    background: #fff2dc;
+    border-top: 1px solid #e8c77f;
+}
+
+#cartTotal {
+    margin-bottom: 15px;
+    color: #8b1020;
+    font-size: 19px;
+    font-weight: 900;
+    text-align: right;
+}
+
+
+/* 清空购物车按钮 */
+
+#cartClearBtn {
+    width: 100%;
+    padding: 11px;
+
+    background: transparent;
+    color: #9a3c35;
+
+    border: 1px solid #d8aaa0;
+    border-radius: 9px;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+#cartClearBtn:hover {
+    background: #f9e0dc;
+}
+
+
+/* WhatsApp 询价按钮 */
+
+#cartWhatsAppBtn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px;
+
+    background: linear-gradient(135deg, #168b50, #086b3a);
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 13px;
+    font-weight: 900;
+
+    cursor: pointer;
+    transition: .3s;
+
+    box-shadow: 0 5px 14px rgba(0, 120, 60, .18);
+}
+
+#cartWhatsAppBtn:hover {
+    background: linear-gradient(135deg, #20a660, #087c43);
+    transform: translateY(-2px);
+}
+
+
+/* 手机端购物车 */
+
+@media (max-width: 650px) {
+
+    #cartFloatBtn {
+        right: 15px;
+        bottom: 15px;
+        min-height: 52px;
+        padding: 0 17px;
+        font-size: 13px;
+    }
+
+    #cartPanel {
+        right: 10px;
+        bottom: 78px;
+
+        width: calc(100vw - 20px);
+        max-height: calc(100vh - 100px);
+
+        border-radius: 15px;
+    }
+
+    .cart-header {
+        padding: 16px;
+    }
+
+    .cart-header h2 {
+        font-size: 16px;
+    }
+
+    #cartItems {
+        padding: 12px;
+    }
+
+    .cart-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .cart-controls {
+        justify-content: flex-start;
+    }
+
+    .cart-footer {
+        padding: 13px;
+    }
+
+    .product-info .view-product-btn,
+    .product-info .add-cart-btn {
+        font-size: 10px;
+        min-height: 39px;
+    }
+}
