@@ -289,7 +289,7 @@ const PRODUCTS = [
         id: 23,
         brand: "发财",
         name: "68尺 【满堂红】 4/1",
-        neme_en: "【House Full Of Prosperity】 68 Feet 4/1
+        neme_en: "【House Full Of Prosperity】 68 Feet 4/1",
         category: "礼炮",
         image: "https://i.postimg.cc/GtvNz2Qg/mmexport1797433146027.jpg",
         price: "RM 0.00",
