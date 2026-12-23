@@ -778,7 +778,7 @@ const PRODUCTS = [
         name_en: "1 Inch + 1.2 Inch + 2 Inch + 3 Inch Holes 88 Shots 【Staircase Fireworks】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/2ywPxWh0/mmexport1797433329705.jpg",
-        price: "RM 980.00,
+        price: "RM 980.00",
         description: "",
         description_en: "",
         video: ""
@@ -791,7 +791,7 @@ const PRODUCTS = [
         name_en: "4 Inch Height 0.8 Inch Holes 168 Shots 【Navy Forces】 3/1",
         category: "烟花",
         image: "https://i.postimg.cc/MHDhYBVt/mmexport1797433331790.jpg",
-        price: "RM 260.00,
+        price: "RM 260.00",
         description: "",
         description_en: "",
         video: ""
@@ -804,7 +804,7 @@ const PRODUCTS = [
         name_en: "4 Inch Height 0.8 Inch Holes 299 Shots 【Air Forces】 2/1",
         category: "烟花",
         image: "https://i.postimg.cc/MHDhYBVt/mmexport1797433331790.jpg",
-        price: "RM 460.00,
+        price: "RM 460.00",
         description: "",
         description_en: "",
         video: ""
@@ -817,7 +817,7 @@ const PRODUCTS = [
         name_en: "4 Inch Height 0.8 Inch Holes 268 Shots 【Army Forces】 2/1",
         category: "烟花",
         image: "https://i.postimg.cc/FzZ2xS3C/mmexport1797433335771.jpg",
-        price: "RM 360.00,
+        price: "RM 360.00",
         description: "",
         description_en: "",
         video: ""
@@ -830,7 +830,7 @@ const PRODUCTS = [
         name_en: "2 Inch Holes 48 Shots 【The Winner Takes All】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/QMvKJ43G/mmexport1798033798729.jpg",
-        price: "RM 600.00,
+        price: "RM 600.00",
         description: "",
         description_en: "",
         video: ""
@@ -843,7 +843,7 @@ const PRODUCTS = [
         name_en: "1.2 Inch Holes 132 Shots 【Dragon Rules The World】 2/1",
         category: "烟花",
         image: "https://i.postimg.cc/hGNQ1yBn/mmexport1798033808203.jpg",
-        price: "RM 600.00,
+        price: "RM 600.00",
         description: "歌王效果",
         description_en: "King Of Singers Effect",
         video: ""
@@ -856,7 +856,7 @@ const PRODUCTS = [
         name_en: "7 Inch Height 238 Shots 【Joyful Blessings Arrive】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/3wz0FSTH/mmexport1798033874875.jpg",
-        price: "RM 760.00,
+        price: "RM 760.00",
         description: "",
         description_en: "",
         video: ""
