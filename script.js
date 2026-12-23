@@ -544,6 +544,342 @@ closeButton.type = "button";
 
 
     /* ==========================================
+    /* ==========================================
+   购物清单 + WhatsApp 系统
+========================================== */
+
+// WhatsApp 联系号码
+const WHATSAPP_NUMBER = "601123453713";
+
+// 购物清单储存
+let shoppingCart = [];
+
+try {
+    shoppingCart = JSON.parse(
+        localStorage.getItem("hcFireworkCart") || "[]"
+    );
+
+    if (!Array.isArray(shoppingCart)) {
+        shoppingCart = [];
+    }
+} catch (error) {
+    shoppingCart = [];
+}
+
+// 读取商品资料
+function findCartProduct(id) {
+    return productData.find(function (product) {
+        return String(product.id) === String(id);
+    });
+}
+
+// 读取价格数字
+function getCartPrice(product) {
+    const price = String(product.price || "");
+    const number = price.replace(/[^0-9.]/g, "");
+    return parseFloat(number) || 0;
+}
+
+// 格式化金额
+function formatCartMoney(amount) {
+    return "RM " + amount.toFixed(2);
+}
+
+// 保存购物清单
+function saveShoppingCart() {
+    localStorage.setItem(
+        "hcFireworkCart",
+        JSON.stringify(shoppingCart)
+    );
+}
+
+// 建立购物清单界面
+const cartRoot = document.createElement("div");
+cartRoot.id = "hcCartRoot";
+
+cartRoot.innerHTML = 
+    <button id="cartFloatBtn" type="button">
+        🛒 <span id="cartBadge">0</span>
+        <span id="cartFloatText">我的清单</span>
+    </button>
+
+    <div id="cartPanel">
+        <div class="cart-header">
+            <h2 id="cartTitle">我的想要清单</h2>
+            <button id="cartCloseBtn" type="button">×</button>
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div id="cartTotal"></div>
+            <button id="cartClearBtn" type="button">
+                清空清单
+            </button>
+            <button id="cartWhatsAppBtn" type="button">
+                WhatsApp 询价
+            </button>
+        </div>
+    </div>
+;
+
+document.body.appendChild(cartRoot);
+
+// 购物清单文字
+function getCartLanguage() {
+    return typeof getCurrentLanguage === "function"
+        ? getCurrentLanguage()
+        : "zh";
+}
+
+// 打开购物清单
+document.getElementById("cartFloatBtn").addEventListener(
+    "click",
+    function () {
+        document.getElementById("cartPanel").classList.add("show");
+    }
+);
+
+// 关闭购物清单
+document.getElementById("cartCloseBtn").addEventListener(
+    "click",
+    function () {
+        document.getElementById("cartPanel").classList.remove("show");
+    }
+);
+
+// 添加商品
+function addToShoppingCart(product) {
+    const existing = shoppingCart.find(function (item) {
+        return String(item.id) === String(product.id);
+    });
+
+    if (existing) {
+        existing.quantity += 1;
+    } else {
+        shoppingCart.push({
+            id: product.id,
+            quantity: 1
+        });
+    }
+
+    saveShoppingCart();
+    renderShoppingCart();
+
+    document.getElementById("cartPanel").classList.add("show");
+}
+
+// 修改商品数量
+function changeCartQuantity(id, amount) {
+    const item = shoppingCart.find(function (item) {
+        return String(item.id) === String(id);
+    });
+
+    if (!item) return;
+
+    item.quantity += amount;
+
+    if (item.quantity <= 0) {
+        shoppingCart = shoppingCart.filter(function (product) {
+            return String(product.id) !== String(id);
+        });
+    }
+
+    saveShoppingCart();
+    renderShoppingCart();
+}
+
+// 删除商品
+function removeCartProduct(id) {
+    shoppingCart = shoppingCart.filter(function (item) {
+        return String(item.id) !== String(id);
+    });
+
+    saveShoppingCart();
+    renderShoppingCart();
+}
+
+// 显示购物清单
+function renderShoppingCart() {
+    const lang = getCartLanguage();
+    const isEnglish = lang === "en";
+
+    const itemsArea = document.getElementById("cartItems");
+    const totalArea = document.getElementById("cartTotal");
+    const badge = document.getElementById("cartBadge");
+
+    const validItems = shoppingCart.filter(function (item) {
+        return findCartProduct(item.id);
+    });
+
+    const totalQuantity = validItems.reduce(function (sum, item) {
+        return sum + item.quantity;
+    }, 0);
+
+    const totalPrice = validItems.reduce(function (sum, item) {
+        const product = findCartProduct(item.id);
+        return sum + getCartPrice(product) * item.quantity;
+    }, 0);
+   badge.textContent = totalQuantity;
+
+    document.getElementById("cartFloatText").textContent =
+        isEnglish ? "My List" : "我的清单";
+
+    document.getElementById("cartTitle").textContent =
+        isEnglish ? "My Wishlist" : "我的想要清单";
+
+    document.getElementById("cartClearBtn").textContent =
+        isEnglish ? "Clear All" : "清空清单";
+
+    document.getElementById("cartWhatsAppBtn").textContent =
+        isEnglish ? "WhatsApp Enquiry" : "WhatsApp 询价";
+
+    itemsArea.innerHTML = "";
+
+    if (validItems.length === 0) {
+        itemsArea.innerHTML = 
+            <div class="cart-empty">
+                ${isEnglish
+                    ? "Your list is currently empty."
+                    : "你的清单目前还是空的，快去挑选喜欢的商品吧！"}
+            </div>
+        ;
+    }
+
+    validItems.forEach(function (item) {
+        const product = findCartProduct(item.id);
+        const name = getProductText(product, "name");
+        const price = getCartPrice(product);
+        const subtotal = price * item.quantity;
+
+        const row = document.createElement("div");
+        row.className = "cart-item";
+
+        const details = document.createElement("div");
+        details.className = "cart-item-details";
+
+        const title = document.createElement("strong");
+        title.textContent = name;
+
+        const unitPrice = document.createElement("small");
+        unitPrice.textContent =
+            (isEnglish ? "Unit price: " : "单价：") +
+            (product.price || "RM 0.00");
+
+        const subtotalText = document.createElement("small");
+        subtotalText.textContent =
+            (isEnglish ? "Subtotal: " : "小计：") +
+            formatCartMoney(subtotal);
+
+        details.append(title, unitPrice, subtotalText);
+
+        const controls = document.createElement("div");
+        controls.className = "cart-controls";
+
+        controls.innerHTML = 
+            <button type="button" data-action="minus">−</button>
+            <span>${item.quantity}</span>
+            <button type="button" data-action="plus">+</button>
+            <button type="button" data-action="remove">
+                ${isEnglish ? "Delete" : "删除"}
+            </button>
+        ;
+
+        controls.querySelector('[data-action="minus"]')
+            .addEventListener("click", function () {
+                changeCartQuantity(item.id, -1);
+            });
+
+        controls.querySelector('[data-action="plus"]')
+            .addEventListener("click", function () {
+                changeCartQuantity(item.id, 1);
+            });
+
+        controls.querySelector('[data-action="remove"]')
+            .addEventListener("click", function () {
+                removeCartProduct(item.id);
+            });
+
+        row.append(details, controls);
+        itemsArea.appendChild(row);
+    });
+
+    totalArea.textContent =
+        (isEnglish ? "Total: " : "商品总额：") +
+        formatCartMoney(totalPrice);
+}
+
+// 清空购物清单
+document.getElementById("cartClearBtn").addEventListener(
+    "click",
+    function () {
+        shoppingCart = [];
+        saveShoppingCart();
+        renderShoppingCart();
+    }
+);
+
+// 生成 WhatsApp 消息
+document.getElementById("cartWhatsAppBtn").addEventListener(
+    "click",
+    function () {
+        const lang = getCartLanguage();
+        const isEnglish = lang === "en";
+
+        const validItems = shoppingCart.filter(function (item) {
+            return findCartProduct(item.id);
+        });
+
+        if (validItems.length === 0) {
+            alert(isEnglish
+                ? "Please add products to your list first."
+                : "请先添加你想要的商品。");
+            return;
+        }
+
+        let totalPrice = 0;
+
+        let message = isEnglish
+            ? "Hello! I am interested in these products:\n\n"
+            : "你好！我想了解以下商品：\n\n";
+
+        validItems.forEach(function (item, index) {
+            const product = findCartProduct(item.id);
+            const name = getProductText(product, "name");
+            const price = getCartPrice(product);
+            const subtotal = price * item.quantity;
+
+            totalPrice += subtotal;
+
+            message +=
+                (index + 1) + ". " + name + "\n" +
+                (isEnglish ? "Unit price: " : "单价：") +
+                (product.price || "RM 0.00") + "\n" +
+                (isEnglish ? "Quantity: " : "数量：") +
+                item.quantity + "\n" +
+                (isEnglish ? "Subtotal: " : "小计：") +
+                formatCartMoney(subtotal) + "\n\n";
+        });
+
+        message +=
+            (isEnglish ? "Total: " : "商品总额：") +
+            formatCartMoney(totalPrice) + "\n\n";
+
+        message += isEnglish
+            ? "Please contact me for order confirmation. Thank you!"
+            : "麻烦联系我确认订单，谢谢！";
+
+        const whatsappURL =
+            "https://wa.me/" + WHATSAPP_NUMBER +
+            "?text=" + encodeURIComponent(message);
+
+        window.open(whatsappURL, "_blank");
+    }
+);
+
+// 初始化购物清单
+renderShoppingCart();
+    
        7. 显示商品卡片
        ========================================== */
 
