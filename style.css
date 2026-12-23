@@ -1874,3 +1874,139 @@ img {
         min-height: 39px;
     }
 }
+
+/* ==========================================
+   H&C FIREWORK - BRAND & CATEGORY BUTTONS
+   ========================================== */
+
+/* 品牌按钮区域 */
+.brand-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* 品牌按钮 */
+.brand-btn {
+    position: relative;
+    padding: 12px 24px;
+    border: 1px solid #d5ad55;
+    border-radius: 50px;
+
+    background: linear-gradient(145deg, #fffaf0, #f5e8d0);
+    color: #8b1725;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    box-shadow: 0 3px 10px rgba(100, 20, 20, 0.08);
+}
+
+/* 品牌按钮悬停 */
+.brand-btn:hover {
+    background: linear-gradient(135deg, #c91c32, #780817);
+    color: #ffe6a0;
+
+    border-color: #e8b94f;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 18px rgba(130, 15, 30, 0.2);
+}
+
+/* 当前选中的品牌 */
+.brand-btn.active {
+    background: linear-gradient(135deg, #c91c32, #720817);
+    color: #ffe6a0;
+
+    border: 1px solid #e8b94f;
+
+    box-shadow:
+        0 5px 15px rgba(130, 15, 30, 0.2),
+        inset 0 1px 3px rgba(255,255,255,0.15);
+}
+
+
+/* ==========================================
+   CATEGORY BUTTONS
+   ========================================== */
+
+/* 分类按钮区域 */
+.category-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* 分类按钮 */
+.category-btn {
+    padding: 10px 17px;
+
+    border: 1px solid #e5d0a5;
+    border-radius: 10px;
+
+    background: linear-gradient(145deg, #fffaf0, #f5ead7);
+    color: #795b36;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+
+    box-shadow: 0 2px 7px rgba(100, 50, 20, 0.05);
+}
+
+/* 分类按钮悬停 */
+.category-btn:hover {
+    background: linear-gradient(135deg, #f5d98f, #e8bd61);
+    color: #74101d;
+
+    border-color: #c99b42;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 12px rgba(150, 100, 20, 0.15);
+}
+
+/* 当前选中的分类 */
+.category-btn.active {
+    background: linear-gradient(135deg, #c91c32, #720817);
+    color: #ffe6a0;
+
+    border: 1px solid #e8b94f;
+
+    box-shadow: 0 4px 12px rgba(130, 15, 30, 0.18);
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+   ========================================== */
+
+@media (max-width: 650px) {
+
+    .brand-navigation {
+        gap: 8px;
+    }
+
+    .brand-btn {
+        padding: 10px 16px;
+        font-size: 11px;
+    }
+
+    .category-navigation {
+        gap: 7px;
+    }
+
+    .category-btn {
+        padding: 9px 12px;
+        font-size: 10px;
+    }
+
+}
