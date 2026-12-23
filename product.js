@@ -619,12 +619,246 @@ const PRODUCTS = [
         id: 49,
         brand: "财神",
         name: "9寸高 1寸+1.2寸 132发 【九天魔音】 2/1",
-        name_en: "9 Inch Height 1 + 1.2 Inch Hole 112 Shots 【Divine Sound Of Nine Heavens】 2/1",
+        name_en: "9 Inch Height 1 + 1.2 Inch Hole 132 Shots 【Divine Sound Of Nine Heavens】 2/1",
         category: "烟花",
         image: "https://i.postimg.cc/SNcsWc76/mmexport1797433139597.jpg",
         price: "RM 650.00",
         description: "歌王 + 轰炸效果",
         description_en: "King Of Singer + Explosive Effect",
+        video: ""
+    },
+
+   {
+        id: 50,
+        brand: "VIP",
+        name: "9寸高 138发 【项羽】 1/1",
+        name_en: "9 Inch Height 138 Shots 【Xiang YU】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/Jn303Tnb/mmexport1797433306008.jpg",
+        price: "RM 780.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+   {
+        id: 51,
+        brand: "VIP",
+        name: "9寸高 138发 【白起】 1/1",
+        name_en: "9 Inch Height 138 Shots 【Bai Qi】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/xCG8GsCG/mmexport1797433307817.jpg",
+        price: "RM 750.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+   {
+        id: 52,
+        brand: "VIP",
+        name: "9寸高 138发 【韩信】 1/1",
+        name_en: "9 Inch Height 138 Shots 【Han Xin】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/mD3k3dDF/mmexport1797433309747.jpg",
+        price: "RM 820.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+   {
+        id: 53,
+        brand: "VIP",
+        name: "9寸高 138发 【薛仁贵】 1/1",
+        name_en: "9 Inch Height 138 Shots 【Xue Rengui】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/V69v976B/mmexport1797433311616.jpg",
+        price: "RM 820.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+   {
+        id: 54,
+        brand: "VIP",
+        name: "9寸高 138发 【霍去病】 1/1",
+        name_en: "9 Inch Height 138 Shots 【Huo Qubing】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/wM6vwhyR/mmexport1797433313791.jpg",
+        price: "RM 850.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+   {
+        id: 55,
+        brand: "VIP",
+        name: "9寸高 138发 【常遇春】 1/1",
+        name_en: "9 Inch Height 138 Shots 【Chang Yuchun】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/yxVdLFgR/mmexport1797433315557.jpg",
+        price: "RM 720.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+   {
+        id: 56,
+        brand: "VIP",
+        name: "10寸高 1.2寸 138发 【张三丰】异形 1/1",
+        name_en: "10 Inch Height 1.2 Inch Holes 138 Shots 【Zhang Sanfeng】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/50pYd7MK/mmexport1797433325849.jpg",
+        price: "RM 850.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+   {
+        id: 57,
+        brand: "VIP",
+        name: "10寸高 1.2寸 138发 【张三丰】异形 1/1",
+        name_en: "10 Inch Height 1.2 Holes 138 Shots 【Zhang Sanfeng】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/C1JBTPVv/mmexport1797433323961.jpg",
+        price: "RM 850.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+   {
+        id: 58,
+        brand: "VIP",
+        name: "11寸高 1.2寸+2寸 138发 【东方不败】异形 1/1",
+        name_en: "11 Inch Height 1.2 Inch + 2 Inch Holes 138 Shots 【Dongfang Bubai】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/63z2JjNj/mmexport1797433321936.jpg",
+        price: "RM 980.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+   {
+        id: 59,
+        brand: "VIP",
+        name: "9寸高 1寸+1.2寸 138发 异形【喜羊羊】狼嚎九重天 1/1",
+        name_en: "9 Inch Height 1 Inch + 1.2 Inch Holes 138 Shots 【Pleasant Goat】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/Hx3cDZC6/mmexport1797433318276.jpg",
+        price: "RM 690.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+   {
+        id: 60,
+        brand: "VIP",
+        name: "7寸高 388发【千禧门】 1/1",
+        name_en: "7 Inch Height 388 Shots 【Millennium Gate】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/nrk61mB2/mmexport1797433327932.jpg",
+        price: "RM 1070.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+   {
+        id: 61,
+        brand: "VIP",
+        name: "1寸+1.2寸+2寸+3寸 88发【楼梯烟花】 1/1",
+        name_en: "1 Inch + 1.2 Inch + 2 Inch + 3 Inch Holes 88 Shots 【Staircase Fireworks】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/2ywPxWh0/mmexport1797433329705.jpg",
+        price: "RM 980.00,
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+    {
+        id: 62,
+        brand: "VIP",
+        name: "4寸高 0.8寸 168发【海军】 3/1",
+        name_en: "4 Inch Height 0.8 Inch Holes 168 Shots 【Navy Forces】 3/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/MHDhYBVt/mmexport1797433331790.jpg",
+        price: "RM 260.00,
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+    {
+        id: 63,
+        brand: "VIP",
+        name: "4寸高 0.8寸 299发【空军】 2/1",
+        name_en: "4 Inch Height 0.8 Inch Holes 299 Shots 【Air Forces】 2/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/MHDhYBVt/mmexport1797433331790.jpg",
+        price: "RM 460.00,
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+    {
+        id: 64,
+        brand: "VIP",
+        name: "4寸高 0.8寸 268发【陆军】 2/1",
+        name_en: "4 Inch Height 0.8 Inch Holes 268 Shots 【Army Forces】 2/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/FzZ2xS3C/mmexport1797433335771.jpg",
+        price: "RM 360.00,
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+    {
+        id: 65,
+        brand: "其他",
+        name: "2寸 48发【胜者为王】 1/1",
+        name_en: "2 Inch Holes 48 Shots 【The Winner Takes All】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/QMvKJ43G/mmexport1798033798729.jpg",
+        price: "RM 600.00,
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+    {
+        id: 66,
+        brand: "其他",
+        name: "1.2寸 132发【龙行天下】 2/1",
+        name_en: "1.2 Inch Holes 132 Shots 【Dragon Rules The World】 2/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/hGNQ1yBn/mmexport1798033808203.jpg",
+        price: "RM 600.00,
+        description: "歌王效果",
+        description_en: "King Of Singers Effect",
+        video: ""
+    },
+
+    {
+        id: 67,
+        brand: "VIP",
+        name: "7寸高 238发【喜临门】 1/1",
+        name_en: "7 Inch Height 238 Shots 【Joyful Blessings Arrive】 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/3wz0FSTH/mmexport1798033874875.jpg",
+        price: "RM 760.00,
+        description: "",
+        description_en: "",
         video: ""
     }
 ];
