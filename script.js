@@ -649,6 +649,9 @@ document.getElementById("cartCloseBtn").addEventListener(
 
 // 添加商品
 function addToShoppingCart(product) {
+    if (product.soldOut === true) {
+    return;
+}
     const existing = shoppingCart.find(function (item) {
         return String(item.id) === String(product.id);
     });
@@ -913,6 +916,11 @@ renderShoppingCart();
 
         }
 
+        // 售罄商品自动排列到最后
+        filteredProducts.sort(function (a, b) {
+        return Number(!!a.soldOut) - Number(!!b.soldOut);
+        });
+       
         // 没有商品时显示提示
         if (filteredProducts.length === 0) {
 
@@ -935,11 +943,28 @@ renderShoppingCart();
 
                 var card = createElement("div", "product-card");
 
-                var image = createElement("img", "product-image");
+               // 商品照片容器
+               var imageWrap = createElement("div", "product-image-wrap");
 
-                image.src = product.image || "";
-                image.alt = product.name || "商品图片";
-                image.loading = "lazy";
+               // 商品照片
+               var image = createElement("img", "product-image");
+
+               image.src = product.image || "";
+               image.alt = product.name || "商品图片";
+               image.loading = "lazy";
+
+               imageWrap.appendChild(image);
+
+                // 售罄标记
+               if (product.soldOut === true) {
+                    var soldOutBadge = createElement(
+                        "div",
+                        "sold-out-badge",
+                        "SOLD OUT"
+                );
+
+                imageWrap.appendChild(soldOutBadge);
+               }
 
                 var info = createElement("div", "product-info");
 
@@ -984,6 +1009,13 @@ renderShoppingCart();
 
               addCartButton.type = "button";
 
+              // 售罄商品禁止加入购物清单
+         if (product.soldOut === true) {
+              addCartButton.textContent = "SOLD OUT";
+              addCartButton.disabled = true;
+              addCartButton.classList.add("sold-out-button");
+         }
+
               addCartButton.addEventListener("click", function (event) {
                   event.stopPropagation();
                   addToShoppingCart(product);
@@ -1008,7 +1040,7 @@ renderShoppingCart();
                 info.appendChild(button);
                 info.appendChild(addCartButton);
 
-                card.appendChild(image);
+                card.appendChild(imageWrap);
                 card.appendChild(info);
 
                 productGrid.appendChild(card);
