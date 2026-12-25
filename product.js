@@ -874,6 +874,58 @@ const PRODUCTS = [
         description: "",
         description_en: "",
         video: ""
+    },
+
+    {
+        id: 68,
+        brand: "蓝梦",
+        name: "蓝梦【3000头】顺利红 15尺 30/1",
+        name_en: "Blue Dreams 【3000 Shots】Fortune Red 30/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/SspQ4fJW/photo-2026-12-25-22-50-41.jpg",
+        price: "RM 25.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+    {
+        id: 69,
+        brand: "其他",
+        name: "【3000头】全中炮玫瑰 12尺 30/1",
+        name_en: "【3000 Shots】Rose Pink 12 Feet 30/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/W3PpVwhG/photo-2026-12-25-22-50-38.jpg",
+        price: "RM 25.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+    {
+        id: 70,
+        brand: "其他",
+        name: "【3000头】顺利红 14尺 20/1",
+        name_en: "【3000 Shots】Fortune Red 14 Feet 20/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/3wGrzcJG/photo-2026-12-25-22-49-50.jpg",
+        price: "RM 25.00",
+        description: "",
+        description_en: "",
+        video: ""
+    },
+
+    {
+        id: 71,
+        brand: "其他",
+        name: "【3000头】顺利红 19尺 30/1",
+        name_en: "【3000 Shots】Fortune Red 19 Feet 30/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/j5rqT4LL/photo-2026-12-25-22-50-34.jpg",
+        price: "RM 25.00",
+        description: "",
+        description_en: "",
+        video: ""
     }
 ];
 
