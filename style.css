@@ -2010,3 +2010,48 @@ img {
     }
 
 }
+
+/* =================================
+   SOLD OUT PRODUCT DESIGN
+   ================================= */
+
+.product-image-wrap {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.product-image-wrap .product-image {
+    display: block;
+    width: 100%;
+}
+
+/* 售罄覆盖层 */
+.sold-out-badge {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0, 0, 0, 0.48);
+
+    color: #ffffff;
+    font-size: clamp(22px, 4vw, 34px);
+    font-weight: 900;
+    letter-spacing: 4px;
+
+    text-shadow: 0 3px 8px rgba(0, 0, 0, 0.8);
+
+    pointer-events: none;
+}
+
+/* 售罄按钮 */
+.sold-out-button {
+    background: #777 !important;
+    color: #fff !important;
+    border: 1px solid #999 !important;
+    cursor: not-allowed !important;
+    opacity: 0.8;
+}
