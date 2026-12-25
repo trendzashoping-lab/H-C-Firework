@@ -72,7 +72,8 @@ const PRODUCTS = [
         price: "RM 0.00",
         description: "70尺 988礼炮 喜庆吉祥 财源广进",
         description_en: "70 Feet KS988 ",
-        video: ""
+        video: "",
+        soldOut: true
     },
 
     {
@@ -82,21 +83,23 @@ const PRODUCTS = [
         name_en: "【Crazy Robot】 45/12",
         category: "摔炮",
         image: "https://cdn.phototourl.com/anon/2026-12-16-6ae4cb2e-3ff6-4342-be2f-7aaed17b2a4c.jpg",
-        price: "RM 0.00",
+        price: "RM 17.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: false
     },
 
     {
         id: 7,
-        brand: "其他",
+        brand: "青鸟",
         name: "【狼嚎火箭】 18/6",
         name_en: "【Wolf Rocket】 18/6",
         category: "其他",
         image: "https://cdn.phototourl.com/anon/2026-12-16-4e390f6a-b624-42cf-a300-f0e036d85676.jpg",
-        price: "RM 50.00",
+        price: "RM 60.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: false
     },
 
     {
@@ -107,9 +110,10 @@ const PRODUCTS = [
         name_ms: "",
         category: "其他",
         image: "https://i.postimg.cc/kX0xyGS4/jin-niu-1-75-12.jpg",
-        price: "RM 0.00",
+        price: "RM 55.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: false
     },
 
     {
@@ -173,21 +177,23 @@ const PRODUCTS = [
         name_en: "Golden Bull 【Firecracker】 100/20",
         category: "摔炮",
         image: "https://i.postimg.cc/7L5vgBrC/mmexport1797433091467.jpg",
-        price: "RM 12.00",
+        price: "RM 0.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
         id: 14,
         brand: "其他",
-        name: "【三角炮】",
-        name_en: "【Triangle Firecracker】",
+        name: "【三角炮】100/50",
+        name_en: "【Triangle Firecracker】100/50",
         category: "摔炮",
         image: "https://i.postimg.cc/Sxz7C81P/mmexport1797433096004.jpg",
-        price: "RM 30.00",
+        price: "RM 7.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: false
     },
     
     {
@@ -197,9 +203,10 @@ const PRODUCTS = [
         name_en: "US 【Firecracker】 100/20",
         category: "摔炮",
         image: "https://i.postimg.cc/Hk74X5vq/mmexport1797433098265.jpg",
-        price: "RM 12.00",
+        price: "RM 0.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
@@ -209,10 +216,11 @@ const PRODUCTS = [
         name_en: "VIP 【Suprise Dual Colors】 18/1",
         category: "花筒",
         image: "https://i.postimg.cc/x1byMHFr/mmexport1797433100945.jpg",
-        price: "RM 45.00",
+        price: "RM 0.00",
         description: "喷泉花筒",
         description_en: "Fountain Firework Tube",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
@@ -222,10 +230,11 @@ const PRODUCTS = [
         name_en: "VIP 【Rain On Banana Leaves】 24/6",
         category: "花筒",
         image: "https://i.postimg.cc/fR0jmXgV/mmexport1797433104253.jpg",
-        price: "RM 45.00",
+        price: "RM 0.00",
         description: "小型礼花弹",
         description: "Small Ariel Shell",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
@@ -238,7 +247,8 @@ const PRODUCTS = [
         price: "RM 0.00",
         description: "炸珠响天雷",
         description_en: "Thunderous Sky Shaking Explosion",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
@@ -496,7 +506,8 @@ const PRODUCTS = [
         image: "https://i.postimg.cc/05WRWMPX/mmexport1797433188242.jpg",
         price: "RM 175.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: false
     },
     
     {
@@ -521,7 +532,8 @@ const PRODUCTS = [
         image: "https://i.postimg.cc/nzVVmyGK/mmexport1797433247498.jpg",
         price: "RM 89.00",
         description: "",
-        video: "https://screenapp.io/app/share/F3V4dATZJQIQarVJpUoPtWsL"
+        video: "",
+        soldOut: false
     },
     
     {
@@ -533,7 +545,8 @@ const PRODUCTS = [
         image: "https://i.postimg.cc/fLWWdGfc/mmexport1797433257037.jpg",
         price: "RM 89.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: false
     },
     
     {
@@ -923,7 +936,8 @@ const PRODUCTS = [
         price: "RM 25.00",
         description: "",
         description_en: "",
-        video: ""
+        video: "",
+        soldOut: false
     },
 
     {
@@ -936,7 +950,8 @@ const PRODUCTS = [
         price: "RM 25.00",
         description: "",
         description_en: "",
-        video: ""
+        video: "",
+        soldOut: false
     },
 
     {
@@ -949,7 +964,8 @@ const PRODUCTS = [
         price: "RM 25.00",
         description: "",
         description_en: "",
-        video: ""
+        video: "",
+        soldOut: false
     },
 
     {
@@ -962,7 +978,8 @@ const PRODUCTS = [
         price: "RM 25.00",
         description: "",
         description_en: "",
-        video: ""
+        video: "",
+        soldOut: false
     },
 
     {
@@ -1020,6 +1037,76 @@ const PRODUCTS = [
         video: "",
         soldOut: false
     },
+
+    {
+        id: 76,
+        brand: "VIP",
+        name: "VIP【超级魔法棒】 12/10/10",
+        name_en: "VIP【Super Magic Wand】 12/10/10",
+        category: "其他",
+        image: "https://i.postimg.cc/8zF5D5PJ/photo-2026-12-26-00-37-28.jpg",
+        price: "RM 49.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 77,
+        brand: "VIP",
+        name: "VIP【7寸电光花】 30/50/8",
+        name_en: "VIP【7 Inch Electric Spark Flower】 30/50/8",
+        category: "其他",
+        image: "https://i.postimg.cc/sDHXtSy9/photo-2026-12-26-00-37-37.jpg",
+        price: "RM 20.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 78,
+        brand: "VIP",
+        name: "VIP【天地双响】 48/6",
+        name_en: "VIP【Heaven and Earth Double Boom】 48/6",
+        category: "其他",
+        image: "https://i.postimg.cc/157tL6Pr/photo-2026-12-26-00-37-40.jpg",
+        price: "RM 17.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 79,
+        brand: "红鸟",
+        name: "红鸟【炸珠大地开花】 50/50",
+        name_en: "【Ground Blooming Burst】 50/50",
+        category: "其他",
+        image: "https://i.postimg.cc/bwGJ8JNG/photo-2026-12-26-00-37-43.jpg",
+        price: "RM 17.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 80,
+        brand: "红鸟",
+        name: "红鸟【采菊烟花】40/12/12",
+        name_en: "【Chrysanthemum Fireworks】 40/12/12",
+        category: "其他",
+        image: "https://i.postimg.cc/g2wJdJkZ/photo-2026-12-26-00-37-45.jpg",
+        price: "RM 25.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    }
 
 ];
 
