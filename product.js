@@ -1106,7 +1106,134 @@ const PRODUCTS = [
         description_en: "",
         video: "",
         soldOut: false
-    }
+    },
+
+    {
+        id: 81,
+        brand: "VIP",
+        name: "【东方巨龙】3/1",
+        name_en: "【Oriental Dragon】 3/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/9fZym1FB/VIP-wu-cai6m-3-1.jpg",
+        price: "RM 540.00 一箱/Box",
+        description: "五彩 2米长",
+        description_en: "Multicolored 2 Meters Long",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 82,
+        brand: "VIP",
+        name: "【东方巨龙】3/1",
+        name_en: "【Oriental Dragon】 3/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/hGTVDMPb/VIP-te-hong6m-3-1.jpg",
+        price: "RM 540.00 一箱/Box",
+        description: "特红 2米长",
+        description_en: "Extra Red Colors 2 Meters Long",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 82,
+        brand: "VIP",
+        name: "【东方巨龙】3/1",
+        name_en: "【Oriental Dragon】 3/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/vmf5YXHr/VIP-mei-gui-6m-3-1.jpg",
+        price: "RM 540.00 一箱/Box",
+        description: "玫瑰红 2米长",
+        description_en: "Rose Red Colors 2 Meters Long",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 83,
+        brand: "VIP",
+        name: "【东方巨龙】3/1",
+        name_en: "【Oriental Dragon】 3/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/YSYQr8qN/VIP-huang6m-3-1.jpg",
+        price: "RM 540.00 一箱/Box",
+        description: "黄金 2米长",
+        description_en: "Gold Colors 2 Meters Long",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 83,
+        brand: "VIP",
+        name: "十万头【开门红】45尺 3/1",
+        name_en: "100k Shots【Prosperous Start】45 Feet 3/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/C5g0yhrG/photo-2026-12-26-01-04-24.jpg",
+        price: "RM 900.00 一箱/Box",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 84,
+        brand: "VIP",
+        name: "一百万头【超级全大炮】100尺 1/1",
+        name_en: "1M Shots【Super All-Large Firecrackers】100 Feet 1/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/tJjb0qvh/photo-2026-12-26-01-04-30.jpg",
+        price: "RM 650.00 一箱/Box",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 84,
+        brand: "VIP",
+        name: "9米【贵族全中炮】10/1",
+        name_en: "9 Meters【Noble Class All Medium Firecrackers】 10/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/PJjHGXVz/photo-2026-12-26-01-04-33.jpg",
+        price: "RM 660.00 一箱/Box",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 85,
+        brand: "VIP",
+        name: "30万头【开门红】75尺 2/1",
+        name_en: "300K Shots【Prosperous Start】75 Feet 2/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/sxrzFjHP/photo-2026-12-26-01-04-35.jpg",
+        price: "RM 920.00 一箱/Box",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 86,
+        brand: "VIP",
+        name: "9米橘色【大吉大利】全中炮 10/1",
+        name_en: "9 Meters Orange Color【Great Fortune & Great Prosperity】All Medium Firecrackers 2/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/brhPXyVg/photo-2026-12-26-01-04-37.jpg",
+        price: "RM 740.00 一箱/Box",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
 
 ];
 
