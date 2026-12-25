@@ -9,12 +9,11 @@ const PRODUCTS = [
     {
         id: 1,
         brand: "马牌",
-        
         name: "马牌 3万9 【金玫瑰礼炮】 5/1",
         name_en: "Horse Brand 39000 【Rose Gold】 5/1",
         category: "礼炮",
         image: "https://cdn.phototourl.com/anon/2026-12-16-64320b27-39cb-4f24-890c-a9417b7a9e43.jpg",
-        price: "单品 RM 155.00",
+        price: "单品RM 155.00",
         price: "一箱 RM 500.00",
         description: "20 尺",
         description_en: "20 Feet",
