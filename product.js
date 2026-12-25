@@ -803,7 +803,7 @@ const PRODUCTS = [
         name: "4寸高 0.8寸 299发【空军】 2/1",
         name_en: "4 Inch Height 0.8 Inch Holes 299 Shots 【Air Forces】 2/1",
         category: "烟花",
-        image: "https://i.postimg.cc/MHDhYBVt/mmexport1797433331790.jpg",
+        image: "https://i.postimg.cc/QN0NLsm3/mmexport1797433333732.jpg",
         price: "RM 460.00",
         description: "",
         description_en: "",
