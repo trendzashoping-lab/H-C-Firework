@@ -14,9 +14,11 @@ const PRODUCTS = [
         name_en: "Horse Brand 39000 【Rose Gold】 5/1",
         category: "礼炮",
         image: "https://cdn.phototourl.com/anon/2026-12-16-64320b27-39cb-4f24-890c-a9417b7a9e43.jpg",
-        price: "RM 220.00",
-        description: "",
-        video: ""
+        price: "RM 155.00",
+        description: "20 尺",
+        description_en: "20 Feet",
+        video: "",
+        soldOut: false
     },
 
     {
@@ -26,23 +28,25 @@ const PRODUCTS = [
         name_en: "Horse Brand 【Wishes Come True】 70M 5/1",
         category: "礼炮",
         image: "https://cdn.phototourl.com/anon/2026-12-16-02f741df-754e-464c-a239-1fd6e0fef63d.jpg",
-        price: "RM 230.00",
+        price: "RM 0.00",
         description: "70尺 全中炮",
         description_en: "All medium size firecrackers",
-        video: ""
+        video: "",
+        soldOut: true
     },
 
     {
         id: 3,
         brand: "马牌",
-        name: "【大老板888】 玫瑰红（70尺）5/1",
+        name: "【大老板888】 全中炮玫瑰红（70尺）5/1",
         name_en: "【BigBoss888】 Rose Red 70Feet 5/1",
         category: "礼炮",
         image: "https://cdn.phototourl.com/anon/2026-12-16-361f8ef9-7135-4d0b-9b3d-6a2a2e670f23.jpg",
-        price: "RM 220.00",
+        price: "RM 155.00",
         description: "70尺 全中炮",
         description_en: "70 Feet All medium size firecrakers",
-        video: ""
+        video: "",
+        soldOut: false
     },
 
     {
@@ -55,7 +59,8 @@ const PRODUCTS = [
         price: "RM 0.00",
         description: "100尺 特红礼炮",
         description_en: "100 Feet Extra Red",
-        video: ""
+        video: "",
+        soldOut: true
     },
 
     {
@@ -141,7 +146,7 @@ const PRODUCTS = [
         name_en: "【Red Hot Prosperity】 (118 Feet) 4/1",
         category: "礼炮",
         image: "https://i.postimg.cc/7LDtmm2j/mmexport1797433083059.jpg",
-        price: "RM 300.00",
+        price: "RM 230.00",
         description: "特红全中炮+足心大炮旦+10尺大布条",
         descrription_en: "Extra Red, Full Load Medium Firecrakers + Large Core Firecracker + 10 Feet Large Cloth Strip",
         video: ""
@@ -154,7 +159,7 @@ const PRODUCTS = [
         name_en: "【Good Luck Comes】 (20 Feet) 5/1",
         category: "礼炮",
         image: "https://i.postimg.cc/YqHXpdX2/mmexport1797433085192.jpg",
-        price: "RM 0.00",
+        price: "RM 170.00",
         description: "399万 特红礼炮",
         description_en: "Extra Red Firecracker",
         video: ""
@@ -238,14 +243,15 @@ const PRODUCTS = [
     {
         id: 19,
         brand: "财神",
-        name: "3399头 【玫瑰喜炮】 15尺",
-        name_en: "3399 Shots 【Rose Firecrackers】 15 Feet",
+        name: "3399头 【玫瑰喜炮】 15尺 28/1",
+        name_en: "3399 Shots 【Rose Firecrackers】 15 Feet 28/1",
         category: "礼炮",
         image: "https://i.postimg.cc/zfh7ZQsM/mmexport1797433108814.jpg",
-        price: "RM 40.00",
+        price: "RM 25.00",
         description: "老朱精品 福运到 20粒大炮+小炮+2尺布条",
         description_en: "Good Fortune Arrives, 20 Large Firecrackers + Small Firecrackers + 2 Foot Cloth Strip",
-        video: ""
+        video: "",
+        soldOut: false
     },
     
     {
@@ -270,7 +276,8 @@ const PRODUCTS = [
         image: "https://i.postimg.cc/Xq9hxJ8D/mmexport1797433141842.jpg",
         price: "RM 0.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
@@ -282,7 +289,8 @@ const PRODUCTS = [
         image: "https://i.postimg.cc/NFRVbM4J/mmexport1797433143927.jpg",
         price: "RM 0.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
@@ -294,7 +302,8 @@ const PRODUCTS = [
         image: "https://i.postimg.cc/GtvNz2Qg/mmexport1797433146027.jpg",
         price: "RM 0.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
@@ -306,7 +315,8 @@ const PRODUCTS = [
         image: "https://i.postimg.cc/vT5jXBzN/mmexport1797433148067.jpg",
         price: "RM 0.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
@@ -445,10 +455,11 @@ const PRODUCTS = [
         name_en: "【Special Colorful Celebration Firecracker】 Purple/Blue/Green/Gold/Orange 5/1",
         category: "礼炮",
         image: "https://i.postimg.cc/VsGQGrm4/mmexport1797433183941.jpg",
-        price: "RM 290.00",
+        price: "RM 0.00",
         description: "蓝紫金橙 随机颜色",
         description_en: "Purple, Blue, Gold, Orange, Random Color Selection",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
@@ -461,7 +472,8 @@ const PRODUCTS = [
         price: "RM 0.00",
         description: "30米 全大炮！！",
         description_en: "30 Feet All Big Firecracker",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
@@ -471,7 +483,7 @@ const PRODUCTS = [
         name_en: "【99K Red Cross The World】 70 Feet 5/1",
         category: "礼炮",
         image: "https://i.postimg.cc/05WRWMPX/mmexport1797433188242.jpg",
-        price: "RM 240.00",
+        price: "RM 175.00",
         description: "",
         video: ""
     },
@@ -485,17 +497,18 @@ const PRODUCTS = [
         image: "https://i.postimg.cc/1RChCnsj/mmexport1797433190322.jpg",
         price: "RM 0.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: true
     },
     
     {
         id: 39,
         brand: "财神",
-        name: "50万 【第一桶金（满地黄金】） 6/1",
-        name_en: "50K 【First Pot Of Gold (Gold Color)】 6/1",
+        name: "50万 【第一桶金（满地黄金】） 10/1",
+        name_en: "50K 【First Pot Of Gold (Gold Color)】 10/1",
         category: "礼炮",
         image: "https://i.postimg.cc/nzVVmyGK/mmexport1797433247498.jpg",
-        price: "RM 120.00",
+        price: "RM 89.00",
         description: "",
         video: "https://screenapp.io/app/share/F3V4dATZJQIQarVJpUoPtWsL"
     },
@@ -503,11 +516,11 @@ const PRODUCTS = [
     {
         id: 40,
         brand: "财神",
-        name: "50万 【第一桶金（特红）】 6/1",
-        name_en: "50K First Pot Of Gold (Extra Red) 6/1",
+        name: "50万 【第一桶金（特红）】 10/1",
+        name_en: "50K First Pot Of Gold (Extra Red) 10/1",
         category: "礼炮",
         image: "https://i.postimg.cc/fLWWdGfc/mmexport1797433257037.jpg",
-        price: "RM 110.00",
+        price: "RM 89.00",
         description: "",
         video: ""
     },
@@ -519,9 +532,10 @@ const PRODUCTS = [
         name_en: "First Pot Of Gold (Purple) 6/1",
         category: "礼炮",
         image: "https://i.postimg.cc/vB88nJtW/mmexport1797433250489.jpg",
-        price: "RM 120.00",
+        price: "RM 0.00",
         description: "",
-        video: ""
+        video: "",
+        soldOut: true
     },
 
    {
