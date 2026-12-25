@@ -548,7 +548,7 @@ closeButton.type = "button";
        ========================================== */
 
 // WhatsApp 联系号码
-const WHATSAPP_NUMBER = "601123453713";
+const WHATSAPP_NUMBER = "60138197327";
 
 // 购物清单储存
 let shoppingCart = [];
