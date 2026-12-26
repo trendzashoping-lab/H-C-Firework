@@ -1350,7 +1350,7 @@ const PRODUCTS = [
         brand: "VIP",
         name: "2.75寸 36发【礼花弹烟花】1/1",
         name_en: "2.75 Inch Holes 36 Shots 【Aerial Shell Fireworks】1/1",
-        category: "烟花""礼花弹",
+        category: "烟花","礼花弹",
         image: "https://i.postimg.cc/J07bJhXM/photo-2026-12-26-21-28-17.jpg",
         price: "RM 880.00",
         description: "",
