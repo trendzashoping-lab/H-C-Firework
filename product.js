@@ -1234,6 +1234,89 @@ const PRODUCTS = [
         soldOut: false
     },
 
+    {
+        id: 87,
+        brand: "VIP",
+        name: "10寸高 138发【郭靖】F1 1/1",
+        name_en: "10 Inch Height 138 Shots 【Guo Jing】F1 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/pTzVPQcS/VIP10-1-1-2(138)1-1.jpg",
+        price: "RM 620.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 88,
+        brand: "VIP",
+        name: "10寸高 138发【张无忌】F8 1/1",
+        name_en: "10 Inch Height 138 Shots 【Zhang Wuji】F8 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/yxK1xJ2n/VIP10-1-2-2(138)1-1.jpg",
+        price: "RM 680.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 89,
+        brand: "VIP",
+        name: "9寸高 138发【金椰王】FA02 1/1",
+        name_en: "9 Inch Height 138 Shots 【Golden Coconut King】FA02 1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/FR3FhbC2/VIP9-1-2(138)1-1.jpg",
+        price: "RM 580.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 90,
+        brand: "VIP",
+        name: "10寸高 1寸 100发【狼嚎雪瀑布】1/1",
+        name_en: "10 Inch Height 0.8 Inch Holes 100 Shots 【Wolf Howl Snowfall Waterfall】1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/W3gpsmYW/VIP-lang-hao-V10100.jpg",
+        price: "RM 580.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 91,
+        brand: "VIP",
+        name: "6寸高 308发【百乐门】1/1",
+        name_en: "6 Inch Height 308 Shots 【Paradise Pavilion】1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/brPyrG4F/VIP-bai-le-men6308.jpg",
+        price: "RM 730.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 91,
+        brand: "VIP",
+        name: "0.8寸+1寸+1.2寸 530发【至尊长虹】1/1",
+        name_en: "0.8 Inch + 1 Inch + 1.2 Inch Holes 530 Shots 【Supreme Rainbow On the Sky】1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/QddpVV3V/photo-2026-12-26-21-09-57.jpg",
+        price: "RM 3388.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    }
 
 ];
 
