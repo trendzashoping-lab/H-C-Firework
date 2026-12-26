@@ -363,11 +363,11 @@ const PRODUCTS = [
         name_en:"【Hundred Flowers In Full Bloom】 300 Shots 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/jdPwQbrT/mmexport1797433162389.jpg",
-        price: "RM 0.00",
+        price: "RM 780.00",
         description: "6寸高 0.8寸孔洞",
         description_en: "6 Inch Height And 0.8 Inch Holes",
         video: "",
-        soldOut: true
+        soldOut: false
     },
     
     {
@@ -443,7 +443,7 @@ const PRODUCTS = [
     {
         id: 33,
         brand: "其他",
-        name: "4寸 【锦绣山河】 16发 1/1",
+        name: "4寸【锦绣山河】 16发 1/1",
         name_en: "【Splendid Landscapes Of The Nation】 16 Shots 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/QN4G49hp/mmexport1797433177947.jpg",
@@ -457,7 +457,7 @@ const PRODUCTS = [
     {
         id: 34,
         brand: "其他",
-        name: "3寸 【麒麟送福】 36发 1/1",
+        name: "3寸【麒麟送福】 36发 1/1",
         name_en: "【Qilin Brings Good Fortune】 36 Shots 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/jqg0gwt4/mmexport1797433181856.jpg",
@@ -475,11 +475,11 @@ const PRODUCTS = [
         name_en: "【Special Colorful Celebration Firecracker】 Purple/Blue/Green/Gold/Orange 5/1",
         category: "礼炮",
         image: "https://i.postimg.cc/VsGQGrm4/mmexport1797433183941.jpg",
-        price: "RM 0.00",
+        price: "RM 1080.00",
         description: "蓝紫金橙 随机颜色",
         description_en: "Purple, Blue, Gold, Orange, Random Color Selection",
         video: "",
-        soldOut: true
+        soldOut: false
     },
     
     {
@@ -568,11 +568,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 1.2 Inch Hole 100 Shots 【Premium Quality】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/KjTQQ0Jq/mmexport1797433115056.jpg",
-        price: "RM 800.00",
+        price: "RM 600.00",
         description: "钛雷效果 + 全扇形",
         description_en: "Titanium Thunder Effect + Full Fan Shaped Effect",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -582,11 +582,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 1.2 Inch Hole 119 Shots 【Dream Crystal】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/tRnrXgp0/mmexport1797433118592.jpg",
-        price: "RM 0.00",
+        price: "RM 740.00",
         description: "全扇形",
         description_en: "Full Fan Shaped Effect",
         video: "",
-       soldOut: true
+        soldOut: false
     },
 
    {
@@ -596,11 +596,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 1.2 Inch Hole 100 Shots 【Rainbow Streches Across The Sky】 2/1",
         category: "烟花",
         image: "https://i.postimg.cc/FFkP9KN4/mmexport1797433120828.jpg",
-        price: "RM 0.00",
-        description: "全扇形",
-        description_en: "Full Fan Shaped Effect",
+        price: "RM 800.00 一箱/Box",
+        description: "直型+彩色花束",
+        description_en: "Straight-Shot + Multicolored Bouquet Effect",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -610,11 +610,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 1.2 Inch Hole 100 Shots 【Pink Flame】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/BZPhqv4J/mmexport1797433122857.jpg",
-        price: "RM 0.00",
+        price: "RM 620.00",
         description: "全扇形",
         description_en: "Full Fan Shaped Effect",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -624,11 +624,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 1.2 Inch Hole 98 Shots 【Rise With The Blue Sky】 2/1",
         category: "烟花",
         image: "https://i.postimg.cc/ZYvfTq4W/mmexport1797433127171.jpg",
-        price: "RM 0.00",
+        price: "RM 800.00",
         description: "直型 + 3层效果",
         description_en: "Straight Effect + 3 Layers Effect",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -638,11 +638,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 1.2 Inch Hole 100 Shots 【Beautyful Starry Sky】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/qB6mk742/mmexport1797433134937.jpg",
-        price: "RM 0.00",
+        price: "RM 600.00",
         description: "直型 + 扇形效果",
         description_en: "Straight Effect + Fan Shaped Effect",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -652,11 +652,11 @@ const PRODUCTS = [
         name_en: "8 Inch Height 1 Inch Hole 112 Shots 【Spectacular And Magical Lights】 2/1",
         category: "烟花",
         image: "https://i.postimg.cc/VLX6jXBW/mmexport1797433137431.jpg",
-        price: "RM 0.00",
+        price: "RM 700.00 一箱/Box",
         description: "扇形效果",
         description_en: "Fan Shaped Effect",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
      {
@@ -666,11 +666,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 1 + 1.2 Inch Hole 132 Shots 【Divine Sound Of Nine Heavens】 2/1",
         category: "烟花",
         image: "https://i.postimg.cc/SNcsWc76/mmexport1797433139597.jpg",
-        price: "RM 0.00",
+        price: "RM 850.00 一箱/Box",
         description: "歌王 + 轰炸效果",
         description_en: "King Of Singer + Explosive Effect",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
