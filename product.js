@@ -24,7 +24,7 @@ const PRODUCTS = [
         id: 2,
         brand: "马牌",
         name: "马牌 【心想事成】（70尺）橙色 5/1",
-        name_en: "Horse Brand 【Wishes Come True】 70M 5/1",
+        name_en: "Horse Brand 70 Feet【Wishes Come True】5/1",
         category: "礼炮",
         image: "https://cdn.phototourl.com/anon/2026-12-16-02f741df-754e-464c-a239-1fd6e0fef63d.jpg",
         price: "RM 0.00",
@@ -38,7 +38,7 @@ const PRODUCTS = [
         id: 3,
         brand: "马牌",
         name: "【大老板888】 全中炮玫瑰红（70尺）5/1",
-        name_en: "【BigBoss888】 Rose Red 70Feet 5/1",
+        name_en: "70Feet【BigBoss888】 Rose Red  5/1",
         category: "礼炮",
         image: "https://cdn.phototourl.com/anon/2026-12-16-361f8ef9-7135-4d0b-9b3d-6a2a2e670f23.jpg",
         price: "RM 155.00",
@@ -52,7 +52,7 @@ const PRODUCTS = [
         id: 4,
         brand: "马牌",
         name: "【超级大富豪】 （70尺） 1/1",
-        name_en: "【Super Billionaire】 70Feet 1/1",
+        name_en: "70 Feet【Super Billionaire】1/1",
         category: "礼炮",
         image: "https://cdn.phototourl.com/anon/2026-12-16-fb706f8d-06db-481f-b1d6-fcae52319849.jpg",
         price: "RM 0.00",
@@ -66,7 +66,7 @@ const PRODUCTS = [
         id: 5,
         brand: "金牛",
         name: "金牛 【金玉满堂】 （70尺） 3/1",
-        name_en: "Golden Bull 【Abundance of Gold And Jade】 70Feet 3/1",
+        name_en: "Golden Bull 70 Feet【Abundance of Gold And Jade】3/1",
         category: "礼炮",
         image: "https://cdn.phototourl.com/anon/2026-12-16-059b4d68-a81b-42f5-9bb0-ed47a457f659.jpg",
         price: "RM 0.00",
@@ -107,7 +107,6 @@ const PRODUCTS = [
         brand: "金牛",
         name: "金牛 【1.75寸 小炮弹】 12/12",
         name_en: "Golden Bull 【1.75 Inch Mini Canonball】 12/12",
-        name_ms: "",
         category: "其他",
         image: "https://i.postimg.cc/kX0xyGS4/jin-niu-1-75-12.jpg",
         price: "RM 55.00",
@@ -120,7 +119,7 @@ const PRODUCTS = [
         id: 9,
         brand: "财神",
         name: "5寸高0.8寸 【八方来财】 100发 8/1",
-        name_en: "5 Inch Height 0.8 Inch 【Wealth Come From All Drections】 100 Shots 8/1",
+        name_en: "5 Inch Height 0.8 Inch Holes 100 Shots【Wealth Come From All Drections】8/1",
         category: "烟花",
         image: "https://i.postimg.cc/sgZ97SHN/mmexport1797433093860.jpg",
         price: "RM 99.00",
@@ -134,7 +133,7 @@ const PRODUCTS = [
         id: 10,
         brand: "招财",
         name: "招财 【观澜天下/观澜盛世/花绕九州】 583发 1/1",
-        name_en: "【Properous Golden Era】 583 Shots 1/1",
+        name_en: "583 Shots【Properous Golden Era】1/1",
         category: "烟花",
         image: "https://i.postimg.cc/1ztwmFh9/mmexport1797433078795.jpg",
         price: "RM 0.00",
@@ -1316,7 +1315,106 @@ const PRODUCTS = [
         description_en: "",
         video: "",
         soldOut: false
+    },
+
+    {
+        id: 92,
+        brand: "VIP",
+        name: "2寸 88发【罗马之夜】1/1",
+        name_en: "2 Inch Holes 88 Shots 【Night in Rome】1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/7hBSNy1r/photo-2026-12-26-21-28-12.jpg",
+        price: "RM 780.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 93,
+        brand: "VIP",
+        name: "2寸 108发【财气冲天】1/1",
+        name_en: "2 Inch Holes 108 Shots 【Fortune Soars to the Sky】1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/j28yhr6T/photo-2026-12-26-21-28-06.jpg",
+        price: "RM 950.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 94,
+        brand: "VIP",
+        name: "2.75寸 36发【礼花弹烟花】1/1",
+        name_en: "2.75 Inch Holes 36 Shots 【Aerial Shell Fireworks】1/1",
+        category: "烟花""礼花弹",
+        image: "https://i.postimg.cc/J07bJhXM/photo-2026-12-26-21-28-17.jpg",
+        price: "RM 880.00",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 95,
+        brand: "VIP",
+        name: "1寸 99发【狼嚎雪瀑布】1/1",
+        name_en: "1 Inch Holes 99 Shots 【Wolf Howl Snowfall Waterfall】1/1",
+        category: "烟花",
+        image: "https://i.postimg.cc/nrdq1tKX/photo-2026-12-26-21-28-21.jpg",
+        price: "RM 650.00",
+        description: "扇形效果",
+        description_en: "Fan Shaped Effect",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 96,
+        brand: "VIP",
+        name: "【三万九玫瑰金】5/1",
+        name_en: "【39000 Rose Gold Firecracker】5/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/wjxjpmpp/photo-2026-12-26-21-28-24.jpg",
+        price: "RM 860.00 一箱/Box",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 97,
+        brand: "VIP",
+        name: "68尺【国旗红】5/1",
+        name_en: "68 Feet【National Flag Red】5/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/bwYwhtjR/photo-2026-12-26-21-28-33.jpg",
+        price: "RM 810.00 一箱/Box",
+        description: "全中炮",
+        description_en: "All Medium Firecracker",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 98,
+        brand: "VIP",
+        name: "23尺【金龙鱼三万九】5/1",
+        name_en: "23 Feet【Golden Arowana 39K】5/1",
+        category: "礼炮",
+        image: "https://i.postimg.cc/13R3QqZ2/photo-2026-12-26-21-28-36.jpg",
+        price: "RM 840.00 一箱/Box",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
     }
+
 
 ];
 
