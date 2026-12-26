@@ -624,7 +624,7 @@ const PRODUCTS = [
         name_en: "9 Inch Height 1.2 Inch Hole 98 Shots 【Rise With The Blue Sky】 2/1",
         category: "烟花",
         image: "https://i.postimg.cc/ZYvfTq4W/mmexport1797433127171.jpg",
-        price: "RM 800.00",
+        price: "RM 800.00 一箱/Box",
         description: "直型 + 3层效果",
         description_en: "Straight Effect + 3 Layers Effect",
         video: "",
