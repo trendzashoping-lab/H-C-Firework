@@ -572,7 +572,6 @@ const PRODUCTS = [
         description: "钛雷效果 + 全扇形",
         description_en: "Titanium Thunder Effect + Full Fan Shaped Effect",
         video: "",
-        soldOut: false
     },
 
    {
