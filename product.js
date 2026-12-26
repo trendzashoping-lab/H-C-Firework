@@ -124,7 +124,7 @@ const PRODUCTS = [
         image: "https://i.postimg.cc/sgZ97SHN/mmexport1797433093860.jpg",
         price: "RM 99.00",
         description: "5寸高0.8寸 双层紫+紫蓝效果",
-        descrption_en: "5 Inch Height, 0.8 Inch Hole, Double Purple layer + Purple Blue Effect",
+        description_en: "5 Inch Height, 0.8 Inch Hole, Double Purple layer + Purple Blue Effect",
         video: "",
         soldOut: false
     },
@@ -152,7 +152,7 @@ const PRODUCTS = [
         image: "https://i.postimg.cc/7LDtmm2j/mmexport1797433083059.jpg",
         price: "RM 230.00",
         description: "特红全中炮+足心大炮旦+10尺大布条",
-        descrription_en: "Extra Red, Full Load Medium Firecrakers + Large Core Firecracker + 10 Feet Large Cloth Strip",
+        description_en: "Extra Red, Full Load Medium Firecrakers + Large Core Firecracker + 10 Feet Large Cloth Strip",
         video: ""
     },
 
@@ -393,7 +393,7 @@ const PRODUCTS = [
         image: "https://i.postimg.cc/rFx0CkLF/mmexport1797433166471.jpg",
         price: "RM 780.00",
         description: "9寸高 1.2寸孔洞",
-        descripton_en: "9 Inch Height And 1.2 Inch Holes",
+        description_en: "9 Inch Height And 1.2 Inch Holes",
         video: "",
         soldOut: false
     },
@@ -443,8 +443,8 @@ const PRODUCTS = [
     {
         id: 33,
         brand: "其他",
-        name: "4寸孔洞 【锦绣山河】 16发 1/1",
-        nama_en: "【Splendid Landscapes Of The Nation】 16 Shots 1/1",
+        name: "4寸 【锦绣山河】 16发 1/1",
+        name_en: "【Splendid Landscapes Of The Nation】 16 Shots 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/QN4G49hp/mmexport1797433177947.jpg",
         price: "RM 0.00",
@@ -1136,7 +1136,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 82,
+        id: 83,
         brand: "VIP",
         name: "【东方巨龙】3/1",
         name_en: "【Oriental Dragon】 3/1",
@@ -1150,7 +1150,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 83,
+        id: 84,
         brand: "VIP",
         name: "【东方巨龙】3/1",
         name_en: "【Oriental Dragon】 3/1",
@@ -1164,7 +1164,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 83,
+        id: 85,
         brand: "VIP",
         name: "十万头【开门红】45尺 3/1",
         name_en: "100k Shots【Prosperous Start】45 Feet 3/1",
@@ -1178,7 +1178,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 84,
+        id: 86,
         brand: "VIP",
         name: "一百万头【超级全大炮】100尺 1/1",
         name_en: "1M Shots【Super All-Large Firecrackers】100 Feet 1/1",
@@ -1192,7 +1192,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 84,
+        id: 87,
         brand: "VIP",
         name: "9米【贵族全中炮】10/1",
         name_en: "9 Meters【Noble Class All Medium Firecrackers】 10/1",
@@ -1206,7 +1206,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 85,
+        id: 88,
         brand: "VIP",
         name: "30万头【开门红】75尺 2/1",
         name_en: "300K Shots【Prosperous Start】75 Feet 2/1",
@@ -1220,7 +1220,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 86,
+        id: 89,
         brand: "VIP",
         name: "9米橘色【大吉大利】全中炮 10/1",
         name_en: "9 Meters Orange Color【Great Fortune & Great Prosperity】All Medium Firecrackers 2/1",
@@ -1234,7 +1234,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 87,
+        id: 90,
         brand: "VIP",
         name: "10寸高 138发【郭靖】F1 1/1",
         name_en: "10 Inch Height 138 Shots 【Guo Jing】F1 1/1",
@@ -1248,7 +1248,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 88,
+        id: 91,
         brand: "VIP",
         name: "10寸高 138发【张无忌】F8 1/1",
         name_en: "10 Inch Height 138 Shots 【Zhang Wuji】F8 1/1",
@@ -1262,7 +1262,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 89,
+        id: 92,
         brand: "VIP",
         name: "9寸高 138发【金椰王】FA02 1/1",
         name_en: "9 Inch Height 138 Shots 【Golden Coconut King】FA02 1/1",
@@ -1276,7 +1276,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 90,
+        id: 93,
         brand: "VIP",
         name: "10寸高 1寸 100发【狼嚎雪瀑布】1/1",
         name_en: "10 Inch Height 0.8 Inch Holes 100 Shots 【Wolf Howl Snowfall Waterfall】1/1",
@@ -1290,7 +1290,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 91,
+        id: 94,
         brand: "VIP",
         name: "6寸高 308发【百乐门】1/1",
         name_en: "6 Inch Height 308 Shots 【Paradise Pavilion】1/1",
@@ -1304,7 +1304,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 91,
+        id: 95,
         brand: "VIP",
         name: "0.8寸+1寸+1.2寸 530发【至尊长虹】1/1",
         name_en: "0.8 Inch + 1 Inch + 1.2 Inch Holes 530 Shots 【Supreme Rainbow On the Sky】1/1",
@@ -1318,7 +1318,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 92,
+        id: 96,
         brand: "VIP",
         name: "2寸 88发【罗马之夜】1/1",
         name_en: "2 Inch Holes 88 Shots 【Night in Rome】1/1",
@@ -1332,7 +1332,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 93,
+        id: 97,
         brand: "VIP",
         name: "2寸 108发【财气冲天】1/1",
         name_en: "2 Inch Holes 108 Shots 【Fortune Soars to the Sky】1/1",
@@ -1346,7 +1346,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 94,
+        id: 98,
         brand: "VIP",
         name: "2.75寸 36发【礼花弹烟花】1/1",
         name_en: "2.75 Inch Holes 36 Shots 【Aerial Shell Fireworks】1/1",
@@ -1360,7 +1360,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 95,
+        id: 99,
         brand: "VIP",
         name: "1寸 99发【狼嚎雪瀑布】1/1",
         name_en: "1 Inch Holes 99 Shots 【Wolf Howl Snowfall Waterfall】1/1",
@@ -1374,7 +1374,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 96,
+        id: 100,
         brand: "VIP",
         name: "【三万九玫瑰金】5/1",
         name_en: "【39000 Rose Gold Firecracker】5/1",
@@ -1388,7 +1388,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 97,
+        id: 101,
         brand: "VIP",
         name: "68尺【国旗红】5/1",
         name_en: "68 Feet【National Flag Red】5/1",
@@ -1402,7 +1402,7 @@ const PRODUCTS = [
     },
 
     {
-        id: 98,
+        id: 102,
         brand: "VIP",
         name: "23尺【金龙鱼三万九】5/1",
         name_en: "23 Feet【Golden Arowana 39K】5/1",
