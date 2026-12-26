@@ -337,11 +337,11 @@ const PRODUCTS = [
         name_en: "【Seven Colors Somersaulting Clouds】 138 Shots 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/c4wgMSNN/mmexport1797433152629.jpg",
-        price: "RM 0.00",
+        price: "RM 780.00",
         description: "9寸高 0.8寸孔洞",
         description_en: "9 Inch Height And 0.8 Inch Holes",
         video: "",
-        soldOut: true
+        soldOut: false
     },
     
     {
@@ -351,10 +351,10 @@ const PRODUCTS = [
         name_en: "【King Of Thousand Flowers】 258 Shots 3/1",
         category: "烟花",
         image: "https://i.postimg.cc/SNC27hpq/mmexport1797433155788.jpg",
-        price: "RM 0.00",
+        price: "RM 900.00 一箱/Box",
         description: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
     
     {
@@ -378,11 +378,11 @@ const PRODUCTS = [
         name_en: "【Butterflies Dancing In Colors】 136 Shots 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/wTLycpdg/mmexport1797433164620.jpg",
-        price: "RM 0.00",
+        price: "RM 750.00",
         description: "1.2寸孔洞",
         description_en: "1.2 Inch Holes",
         video: "",
-        soldOut: true
+        soldOut: false
     },
     
     {
@@ -392,53 +392,53 @@ const PRODUCTS = [
         name_en: "9 Inch Height【Pine Cone】 130 Shots 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/rFx0CkLF/mmexport1797433166471.jpg",
-        price: "RM 0.00",
+        price: "RM 780.00",
         description: "9寸高 1.2寸孔洞",
         descripton_en: "9 Inch Height And 1.2 Inch Holes",
         video: "",
-        soldOut: true
+        soldOut: false
     },
     
     {
         id: 30,
         brand: "VIP",
-        name: "5寸【 混合盆花A（2款）】 138发 4/1",
-        name_en: "【Mixed Flower Pot A (2 Types)】 138 Shots 4/1",
+        name: "5寸【 混合盆花B（2款）】 138发 4/1",
+        name_en: "【Mixed Flower Pot B (2 Types)】 138 Shots 4/1",
         category: "烟花",
         image: "https://i.postimg.cc/CLkBHgVd/mmexport1797433168837.jpg",
-        price: "RM 0.00",
+        price: "RM 740.00 一箱/Box",
         description: "5寸高 0.8寸孔洞 扇形混合盆花",
         description_en: "5 Inch Height And 0.8 Inch Holes, V Shaped Mixed Flower Pot",
         video: "",
-        soldOut: true
+        soldOut: false
     },
     
     {
         id: 31,
         brand: "VIP",
-        name: "9寸高 【芭蕾盛宴】 188发 1/1",
+        name: "9寸高 1寸+1.2寸【芭蕾盛宴】 188发 1/1",
         name_en: "【Ballet Extravaganza】 188 Shots 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/65n2LXNy/mmexport1797433171595.jpg",
-        price: "RM 0.00",
-        description: "9寸高 1.2寸孔洞",
-        description_en: "9 Inch Height And 1.2 Inch Hole",
+        price: "RM 650.00",
+        description: "9寸高 1寸+1.2寸孔洞",
+        description_en: "9 Inch Height And 1 Inch + 1.2 Inch Hole",
         video: "",
-        soldOut: true
+        soldOut: false
     },
     
     {
         id: 32,
         brand: "VIP",
-        name: "【空中芭蕾】 218发 1/1",
-        name_en: "【Aerial Ballet】 218 Shots 1/1",
+        name: "1寸+1.2寸【空中芭蕾】 218发 1/1",
+        name_en: "1 Inch + 1.2 Inch Hole【Aerial Ballet】 218 Shots 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/DyLJdTKJ/mmexport1797433174170.jpg",
-        price: "RM 0.00",
+        price: "RM 750.00",
         description: "1寸+1.2寸孔洞",
         description_en: "1 Inch + 1.2 Inch Hole",
         video: "",
-        soldOut: true
+        soldOut: false
     },
     
     {
@@ -681,11 +681,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 138 Shots 【Xiang YU】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/Jn303Tnb/mmexport1797433306008.jpg",
-        price: "RM 0.00",
+        price: "RM 640.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -695,11 +695,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 138 Shots 【Bai Qi】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/xCG8GsCG/mmexport1797433307817.jpg",
-        price: "RM 0.00",
+        price: "RM 600.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -709,11 +709,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 138 Shots 【Han Xin】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/mD3k3dDF/mmexport1797433309747.jpg",
-        price: "RM 0.00",
+        price: "RM 680.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -723,11 +723,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 138 Shots 【Xue Rengui】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/V69v976B/mmexport1797433311616.jpg",
-        price: "RM 0.00",
+        price: "RM 680.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -737,11 +737,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 138 Shots 【Huo Qubing】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/wM6vwhyR/mmexport1797433313791.jpg",
-        price: "RM 0.00",
+        price: "RM 700.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -751,11 +751,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 138 Shots 【Chang Yuchun】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/yxVdLFgR/mmexport1797433315557.jpg",
-        price: "RM 0.00",
+        price: "RM 600.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -765,11 +765,11 @@ const PRODUCTS = [
         name_en: "10 Inch Height 1.2 Inch Holes 138 Shots 【Zhang Sanfeng】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/50pYd7MK/mmexport1797433325849.jpg",
-        price: "RM 0.00",
+        price: "RM 700.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -779,11 +779,11 @@ const PRODUCTS = [
         name_en: "10 Inch Height 1.2 Holes 138 Shots 【Zhang Sanfeng】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/C1JBTPVv/mmexport1797433323961.jpg",
-        price: "RM 0.00",
+        price: "RM 700.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -793,11 +793,11 @@ const PRODUCTS = [
         name_en: "11 Inch Height 1.2 Inch + 2 Inch Holes 138 Shots 【Dongfang Bubai】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/63z2JjNj/mmexport1797433321936.jpg",
-        price: "RM 0.00",
+        price: "RM 800.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -807,11 +807,11 @@ const PRODUCTS = [
         name_en: "9 Inch Height 1 Inch + 1.2 Inch Holes 138 Shots 【Pleasant Goat】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/Hx3cDZC6/mmexport1797433318276.jpg",
-        price: "RM 0.00",
+        price: "RM 580.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -821,11 +821,11 @@ const PRODUCTS = [
         name_en: "7 Inch Height 388 Shots 【Millennium Gate】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/nrk61mB2/mmexport1797433327932.jpg",
-        price: "RM 0.00",
+        price: "RM 870.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
    {
@@ -835,11 +835,11 @@ const PRODUCTS = [
         name_en: "1 Inch + 1.2 Inch + 2 Inch + 3 Inch Holes 88 Shots 【Staircase Fireworks】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/2ywPxWh0/mmexport1797433329705.jpg",
-        price: "RM 0.00",
+        price: "RM 800.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
     {
@@ -849,11 +849,11 @@ const PRODUCTS = [
         name_en: "4 Inch Height 0.8 Inch Holes 168 Shots 【Navy Forces】 3/1",
         category: "烟花",
         image: "https://i.postimg.cc/MHDhYBVt/mmexport1797433331790.jpg",
-        price: "RM 0.00",
+        price: "RM 650.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
     {
@@ -863,11 +863,11 @@ const PRODUCTS = [
         name_en: "4 Inch Height 0.8 Inch Holes 299 Shots 【Air Forces】 2/1",
         category: "烟花",
         image: "https://i.postimg.cc/QN0NLsm3/mmexport1797433333732.jpg",
-        price: "RM 0.00",
+        price: "RM 750.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
     {
@@ -877,11 +877,11 @@ const PRODUCTS = [
         name_en: "4 Inch Height 0.8 Inch Holes 268 Shots 【Army Forces】 2/1",
         category: "烟花",
         image: "https://i.postimg.cc/FzZ2xS3C/mmexport1797433335771.jpg",
-        price: "RM 0.00",
+        price: "RM 600.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
     {
@@ -919,11 +919,11 @@ const PRODUCTS = [
         name_en: "7 Inch Height 238 Shots 【Joyful Blessings Arrive】 1/1",
         category: "烟花",
         image: "https://i.postimg.cc/3wz0FSTH/mmexport1798033874875.jpg",
-        price: "RM 0.00",
+        price: "RM 630.00",
         description: "",
         description_en: "",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
     {
