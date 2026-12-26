@@ -27,11 +27,11 @@ const PRODUCTS = [
         name_en: "Horse Brand 70 Feet【Wishes Come True】5/1",
         category: "礼炮",
         image: "https://cdn.phototourl.com/anon/2026-12-16-02f741df-754e-464c-a239-1fd6e0fef63d.jpg",
-        price: "RM 0.00",
+        price: "RM 830.00 一箱/Box",
         description: "70尺 全中炮",
-        description_en: "All medium size firecrackers",
+        description_en: "All Medium Size Firecrackers",
         video: "",
-        soldOut: true
+        soldOut: false
     },
 
     {
@@ -1410,6 +1410,48 @@ const PRODUCTS = [
         price: "RM 840.00 一箱/Box",
         description: "",
         description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 103,
+        brand: "财神",
+        name: "【5寸特效礼花弹】24/1",
+        name_en: "【5 Inch Special Effect Aerial Shells】24/1",
+        category: "礼花弹",
+        image: "https://i.postimg.cc/59LPcP1n/te-xiao5-24-1.jpg",
+        price: "RM 1320.00 一箱/Box",
+        description: "",
+        description_en: "",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 104,
+        brand: "财神",
+        name: "【6寸虎尾花弹】10/1",
+        name_en: "【6 Inch Tail Tiger Tail Aerial Shells】10/1",
+        category: "礼花弹",
+        image: "https://i.postimg.cc/xjMsrsY5/hu-wei6-10-1.jpg",
+        price: "RM 970.00 一箱/Box",
+        description: "3种网红高级效果",
+        description_en: "3 Premium Viral Effects",
+        video: "",
+        soldOut: false
+    },
+
+    {
+        id: 105,
+        brand: "财神",
+        name: "【6寸虎尾花弹】10/1",
+        name_en: "【6 Inch Tail Tiger Tail Aerial Shells】10/1",
+        category: "礼花弹",
+        image: "https://i.postimg.cc/xjMsrsY5/hu-wei6-10-1.jpg",
+        price: "RM 970.00 一箱/Box",
+        description: "5种效果",
+        description_en: "5 Type Of Effect",
         video: "",
         soldOut: false
     }
